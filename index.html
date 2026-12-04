@@ -210,7 +210,9 @@ function fillSelect(sel, label, key) {
   sel.hidden = vals.length === 0;
 }
 
-function watchedCodes() { return new Set((watchlist?.products || []).filter(p => p.watch).map(p => String(p.code))); }
+let knownCodes = new Set();
+// 只统计官网列表里还存在的产品，已下架或无效的代码不算
+function watchedCodes() { return new Set((watchlist?.products || []).filter(p => p.watch && knownCodes.has(String(p.code))).map(p => String(p.code))); }
 
 function render() {
   const words = $("#q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -366,6 +368,7 @@ $("#settings").addEventListener("close", () => {
   try {
     const d = await (await fetch("products_all.json", { cache: "no-cache" })).json();
     all = d.products || [];
+    knownCodes = new Set(all.map(p => String(p.code)));
     $("#updated").textContent = `数据更新于 ${d.updated_at || "未知"}`;
     if (d.sample) status("当前是示例数据，真实产品列表接入后会自动替换");
   } catch (e) { status("产品数据读取失败：" + e.message, true); }
