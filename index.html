@@ -90,6 +90,13 @@
   dialog label { display:block; margin:14px 0 6px; font-weight:600; font-size:13px; }
   dialog input { width:100%; height:44px; padding:0 14px; border-radius:12px; border:1px solid rgba(127,127,127,.3); background:transparent; font:inherit; color:inherit; }
   .hint { color:var(--muted); font-size:12px; }
+  .checks { display:flex; flex-wrap:wrap; gap:6px; }
+  .checks label, .switch { display:inline-flex !important; align-items:center; gap:6px; margin:0 !important; font-weight:500 !important;
+    padding:6px 12px; border-radius:999px; border:1px solid rgba(127,127,127,.3); font-size:13px; cursor:pointer; }
+  .checks input, .switch input { width:auto !important; height:auto !important; margin:0; accent-color:var(--primary); }
+  .checks label:has(input:checked) { background:var(--primary-soft); border-color:var(--primary); color:var(--primary); }
+  .switch { margin-top:4px !important; }
+  #np .hint + .switch { margin-bottom:4px !important; }
   @media (max-width: 760px) {
     header { position:relative; padding-left:10px; padding-right:10px; }
     main { padding-left:10px; padding-right:10px; }
@@ -112,6 +119,9 @@
     <div class="title-row">
       <h1>中银理财产品</h1>
       <button id="who" class="who">未登录</button>
+      <button id="bell-btn" class="icon-btn" title="新品提醒设置" aria-label="新品提醒设置">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+      </button>
       <button id="settings-btn" class="icon-btn" title="登录 / 切换用户" aria-label="登录">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>
       </button>
@@ -162,11 +172,32 @@
   </form>
 </dialog>
 
+<dialog id="np">
+  <form method="dialog">
+    <h3>新品上架提醒</h3>
+    <p class="hint">官网出现新产品时，符合下面条件的会发邮件提醒你。每一项不选就是不限。</p>
+    <label class="switch"><input id="np-on" type="checkbox" checked> 开启新品提醒</label>
+    <label>风险等级</label><div class="checks" id="np-risk"></div>
+    <label>产品形态</label><div class="checks" id="np-form"></div>
+    <label>币种</label><div class="checks" id="np-cur"></div>
+    <label>名称包含（任一即可，用空格分隔）</label>
+    <input id="np-kw" type="text" placeholder="例如：稳富 天天">
+    <label>名称不包含（用空格分隔）</label>
+    <input id="np-ex" type="text" placeholder="例如：机构专属 美元">
+    <label>起售金额不超过（元）</label>
+    <input id="np-amt" type="number" min="0" inputmode="decimal" placeholder="不限">
+    <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:18px">
+      <button value="cancel" class="btn">取消</button>
+      <button value="ok" class="btn primary">保存</button>
+    </div>
+  </form>
+</dialog>
+
 <script>
 const $ = s => document.querySelector(s);
 const LS = { id: "bocwm.id", code: "bocwm.code" };
 const API = (window.BOC_CONFIG && window.BOC_CONFIG.api || "").replace(/\/$/, "");
-let all = [], watchlist = null, original = "", sortKey = null, sortDir = 1, me = null;
+let all = [], watchlist = null, original = "", sortKey = null, sortDir = 1, me = null, npFilter = null;
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
 const fmtAmt = v => v == null || v === "" ? "" : Number(v).toLocaleString("zh-CN");
@@ -254,6 +285,7 @@ async function loadWatchlist() {
     const j = await api("load");
     me = { id: j.id, name: j.name };
     watchlist = { products: j.products || [] }; original = dump();
+    npFilter = j.new_product_filter || null;
     status("");
   } catch (e) {
     me = null; watchlist = null;
@@ -289,6 +321,35 @@ async function save() {
 $("#rows").addEventListener("click", e => { const b = e.target.closest(".star"); if (b) toggle(b.dataset.code); });
 ["#q", "#f-form", "#f-risk", "#f-cur", "#f-watched"].forEach(s => $(s).addEventListener("input", render));
 $("#sort").addEventListener("input", () => { const [k, d] = $("#sort").value.split(":"); sortKey = k || null; sortDir = Number(d) || 1; render(); });
+const RISKS = ["R1低风险", "R2中低风险", "R3中风险", "R4中高风险", "R5高风险"];
+function checks(el, values, chosen) {
+  el.innerHTML = values.map(v => `<label><input type="checkbox" value="${esc(v)}" ${chosen.includes(v) ? "checked" : ""}>${esc(v)}</label>`).join("");
+}
+const picked = el => [...el.querySelectorAll("input:checked")].map(i => i.value);
+const words = s => s.split(/[\s,，]+/).map(x => x.trim()).filter(Boolean);
+function openNp() {
+  if (!me) { openLogin(); return; }
+  const f = npFilter || {};
+  $("#np-on").checked = f.enabled !== false;
+  const uniq = k => [...new Set(all.map(p => p[k]).filter(Boolean))].sort();
+  checks($("#np-risk"), [...new Set([...RISKS, ...uniq("risk")])], f.risk || []);
+  checks($("#np-form"), uniq("form"), f.form || []);
+  checks($("#np-cur"), uniq("currency"), f.currency || []);
+  $("#np-kw").value = (f.keywords || []).join(" ");
+  $("#np-ex").value = (f.exclude || []).join(" ");
+  $("#np-amt").value = f.max_min_amount ?? "";
+  $("#np").showModal();
+}
+$("#bell-btn").onclick = openNp;
+$("#np").addEventListener("close", async () => {
+  if ($("#np").returnValue !== "ok") return;
+  const f = { enabled: $("#np-on").checked, risk: picked($("#np-risk")), form: picked($("#np-form")), currency: picked($("#np-cur")),
+    keywords: words($("#np-kw").value), exclude: words($("#np-ex").value), max_min_amount: $("#np-amt").value === "" ? null : Number($("#np-amt").value) };
+  status("保存中…");
+  try { const r = await api("save", { new_product_filter: f }); npFilter = r.new_product_filter || f; status("新品提醒设置已保存"); }
+  catch (e) { status("保存失败：" + e.message, true); }
+});
+
 const openLogin = () => { $("#s-id").value = localStorage[LS.id] || ""; $("#s-code").value = ""; $("#s-logout").hidden = !me; $("#settings").showModal(); };
 $("#settings-btn").onclick = openLogin;
 $("#who").onclick = openLogin;
