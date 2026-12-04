@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中银理财产品 · 关注清单</title>
+<script src="js-yaml.min.js"></script>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --line:#e3e6ea; --text:#1d2129; --muted:#6b7280; --accent:#b8212b; --star:#e8a317; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); }
+  header { background:var(--card); border-bottom:1px solid var(--line); padding:12px 16px; position:sticky; top:0; z-index:5; }
+  h1 { font-size:17px; margin:0 0 8px; }
+  .meta { color:var(--muted); font-size:12px; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  input[type=search], select, input[type=password], input[type=text] { padding:7px 9px; border:1px solid var(--line); border-radius:6px; font:inherit; background:#fff; }
+  input[type=search] { flex:1 1 220px; }
+  button { padding:7px 12px; border:1px solid var(--line); border-radius:6px; background:#fff; font:inherit; cursor:pointer; }
+  button.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  button:disabled { opacity:.5; cursor:default; }
+  main { padding:12px 16px 80px; }
+  table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+  th, td { padding:8px 10px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+  th { background:#fafbfc; font-weight:600; color:var(--muted); font-size:12px; white-space:nowrap; cursor:pointer; user-select:none; }
+  td.num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  tr.watched td { background:#fff8e6; }
+  .star { border:none; background:none; font-size:20px; padding:0 4px; color:#c5c9d0; }
+  .star.on { color:var(--star); }
+  .tag { display:inline-block; padding:0 6px; border-radius:4px; background:#eef0f3; font-size:12px; color:var(--muted); margin-right:4px; }
+  .code { color:var(--muted); font-size:12px; }
+  #status { margin-left:auto; color:var(--muted); font-size:12px; }
+  #savebar { position:fixed; left:0; right:0; bottom:0; background:var(--card); border-top:1px solid var(--line); padding:10px 16px; display:none; gap:8px; align-items:center; }
+  #savebar.show { display:flex; }
+  dialog { border:1px solid var(--line); border-radius:10px; max-width:460px; width:92vw; }
+  dialog label { display:block; margin:10px 0 4px; font-weight:600; }
+  dialog input { width:100%; }
+  .hint { color:var(--muted); font-size:12px; }
+  .empty { padding:40px; text-align:center; color:var(--muted); }
+  @media (max-width: 720px) {
+    thead { display:none; }
+    table, tbody, tr, td { display:block; border:none; }
+    tr { border-bottom:1px solid var(--line); padding:8px 4px; position:relative; }
+    td { padding:2px 8px; }
+    td.num { text-align:left; }
+    td[data-l]::before { content:attr(data-l) "："; color:var(--muted); font-size:12px; }
+    td.c-star { position:absolute; right:4px; top:6px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>中银理财产品 · 关注清单</h1>
+  <div class="bar">
+    <input id="q" type="search" placeholder="搜索产品名称或代码，空格分隔多个词">
+    <select id="f-form"></select>
+    <select id="f-risk"></select>
+    <select id="f-cur"></select>
+    <label><input id="f-watched" type="checkbox"> 只看已关注</label>
+    <button id="settings-btn">设置</button>
+    <span id="status"></span>
+  </div>
+  <div class="meta"><span id="meta"></span> · <span id="updated"></span> · 产品形态和币种按名称推断</div>
+</header>
+<main>
+  <table>
+    <thead><tr>
+      <th></th><th data-k="name">产品名称</th><th data-k="form" title="按产品名称推断">产品形态*</th><th data-k="risk">风险等级</th>
+      <th data-k="min_amount">起售金额(元)</th><th data-k="nav">单位净值</th><th data-k="nav_date">净值日期</th>
+    </tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <div id="empty" class="empty" hidden>没有符合条件的产品</div>
+</main>
+<div id="savebar">
+  <span id="dirty-text"></span>
+  <button id="discard">撤销</button>
+  <button id="save" class="primary">保存到关注清单</button>
+</div>
+
+<dialog id="settings">
+  <form method="dialog">
+    <h3 style="margin-top:0">连接你的监测仓库</h3>
+    <p class="hint">关注清单保存在私有仓库的 products.yaml 里，定时任务按它推送。网页需要一个只能改这个仓库的 GitHub token，只保存在这台设备的浏览器里，不会上传到别处。</p>
+    <label>仓库</label>
+    <input id="s-repo" type="text" placeholder="xtcpete/boc-quota-monitor">
+    <label>GitHub token</label>
+    <input id="s-token" type="password" placeholder="github_pat_...">
+    <p class="hint">创建方法：GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token；Repository access 只选 boc-quota-monitor；Permissions 里 Contents 选 Read and write。</p>
+    <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:12px">
+      <button value="cancel">取消</button>
+      <button id="s-ok" value="ok" class="primary">保存并连接</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+const $ = s => document.querySelector(s);
+const LS = { repo: "bocwm.repo", token: "bocwm.token" };
+let all = [], watchlist = null, original = "", sha = null, yamlDoc = null, sortKey = null, sortDir = 1;
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const fmtAmt = v => v == null || v === "" ? "" : Number(v).toLocaleString("zh-CN");
+const shortName = n => n.replace(/^“|”$/g, "").replace(/^（[^）]*）/, "").replace(/^中银理财[-－]?/, "");
+const status = (t, err) => { $("#status").textContent = t; $("#status").style.color = err ? "#b8212b" : ""; };
+
+function fillSelect(sel, label, key) {
+  const vals = [...new Set(all.map(p => p[key]).filter(Boolean))].sort();
+  sel.innerHTML = `<option value="">${label}：全部</option>` + vals.map(v => `<option>${esc(v)}</option>`).join("");
+  sel.hidden = vals.length === 0;
+}
+
+function watchedCodes() { return new Set((watchlist?.products || []).filter(p => p.watch).map(p => String(p.code))); }
+
+function render() {
+  const words = $("#q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const f = { form: $("#f-form").value, risk: $("#f-risk").value, currency: $("#f-cur").value };
+  const onlyW = $("#f-watched").checked, w = watchedCodes();
+  let list = all.filter(p => {
+    const hay = (p.name + " " + p.code).toLowerCase();
+    if (!words.every(x => hay.includes(x))) return false;
+    for (const k in f) if (f[k] && p[k] !== f[k]) return false;
+    return !onlyW || w.has(String(p.code));
+  });
+  if (sortKey) list.sort((a, b) => (a[sortKey] > b[sortKey] ? 1 : a[sortKey] < b[sortKey] ? -1 : 0) * sortDir);
+  else list.sort((a, b) => w.has(String(b.code)) - w.has(String(a.code)));
+  $("#rows").innerHTML = list.slice(0, 500).map(p => {
+    const on = w.has(String(p.code));
+    return `<tr class="${on ? "watched" : ""}">
+      <td class="c-star"><button class="star ${on ? "on" : ""}" data-code="${esc(p.code)}" title="${on ? "取消关注" : "加入关注"}">${on ? "★" : "☆"}</button></td>
+      <td>${esc(p.name)}<div class="code">${esc(p.code)}${p.currency ? " · " + esc(p.currency) : ""}</div></td>
+      <td data-l="形态">${esc(p.form)}</td><td data-l="风险">${esc(p.risk)}</td>
+      <td class="num" data-l="起售">${fmtAmt(p.min_amount)}</td><td class="num" data-l="净值">${esc(p.nav)}</td>
+      <td data-l="净值日期">${esc(p.nav_date)}</td></tr>`;
+  }).join("");
+  $("#empty").hidden = list.length > 0;
+  $("#meta").textContent = `共 ${all.length} 个产品，筛选后 ${list.length} 个${list.length > 500 ? "（只显示前 500 个）" : ""}，已关注 ${w.size} 个`;
+  updateDirty();
+}
+
+function toggle(code) {
+  if (!watchlist) { $("#settings").showModal(); return; }
+  const p = all.find(x => String(x.code) === code);
+  const items = watchlist.products;
+  const hit = items.find(x => String(x.code) === code);
+  if (hit) hit.watch = !hit.watch;
+  else items.push({ code, name: p.name, keywords: [shortName(p.name)], watch: true });
+  render();
+}
+
+function dump() {
+  const header = "# 关注的产品清单，可以在网页上勾选，也可以直接编辑。\n# watch: true 关注；keywords 是公告标题里认出这个产品用的词。\n";
+  return header + jsyaml.dump(watchlist, { lineWidth: -1, quotingType: '"' });
+}
+function updateDirty() {
+  const dirty = watchlist && dump() !== original;
+  $("#savebar").classList.toggle("show", !!dirty);
+  if (dirty) {
+    const before = new Set((jsyaml.load(original)?.products || []).filter(p => p.watch).map(p => String(p.code)));
+    const now = watchedCodes();
+    const add = [...now].filter(c => !before.has(c)).length, del = [...before].filter(c => !now.has(c)).length;
+    $("#dirty-text").textContent = `新增关注 ${add} 个，取消 ${del} 个，还没保存`;
+  }
+}
+
+async function gh(path, opts = {}) {
+  const r = await fetch(`https://api.github.com/repos/${localStorage[LS.repo]}/${path}`, {
+    ...opts, headers: { Authorization: `Bearer ${localStorage[LS.token]}`, Accept: "application/vnd.github+json", ...(opts.headers || {}) } });
+  if (!r.ok) throw new Error(`GitHub ${r.status}：${(await r.json().catch(() => ({}))).message || ""}`);
+  return r.json();
+}
+const b64dec = s => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g, "")), c => c.charCodeAt(0)));
+const b64enc = s => btoa(String.fromCharCode(...new TextEncoder().encode(s)));
+
+async function loadWatchlist() {
+  if (!localStorage[LS.token] || !localStorage[LS.repo]) { status("未连接仓库，点“设置”连接后才能保存关注"); return; }
+  status("读取关注清单…");
+  try {
+    const f = await gh("contents/products.yaml");
+    sha = f.sha; original = b64dec(f.content);
+    watchlist = jsyaml.load(original) || {}; watchlist.products ||= [];
+    original = dump(); // 规范化，避免只因格式不同就显示“未保存”
+    yamlDoc = b64dec(f.content);
+    status("已连接 " + localStorage[LS.repo]);
+  } catch (e) { status("读取失败：" + e.message, true); }
+  render();
+}
+
+async function save() {
+  $("#save").disabled = true; status("保存中…");
+  try {
+    const cur = await gh("contents/products.yaml"); // 先取最新，避免覆盖别处的修改
+    if (cur.sha !== sha) {
+      const latest = jsyaml.load(b64dec(cur.content)) || {};
+      const mine = new Map(watchlist.products.map(p => [String(p.code), p]));
+      for (const p of latest.products || []) if (!mine.has(String(p.code))) watchlist.products.push(p);
+      for (const k of Object.keys(latest)) if (k !== "products" && !(k in watchlist)) watchlist[k] = latest[k];
+    }
+    const text = dump();
+    const r = await gh("contents/products.yaml", { method: "PUT", body: JSON.stringify({
+      message: "网页更新关注清单", content: b64enc(text), sha: cur.sha }) });
+    sha = r.content.sha; original = text; status("已保存，下一次定时检查开始生效");
+  } catch (e) { status("保存失败：" + e.message, true); }
+  $("#save").disabled = false; render();
+}
+
+$("#rows").addEventListener("click", e => { const b = e.target.closest(".star"); if (b) toggle(b.dataset.code); });
+["#q", "#f-form", "#f-risk", "#f-cur", "#f-watched"].forEach(s => $(s).addEventListener("input", render));
+document.querySelectorAll("th[data-k]").forEach(th => th.addEventListener("click", () => {
+  sortDir = sortKey === th.dataset.k ? -sortDir : 1; sortKey = th.dataset.k; render(); }));
+$("#discard").onclick = () => { watchlist = jsyaml.load(original); render(); };
+$("#save").onclick = save;
+$("#settings-btn").onclick = () => { $("#s-repo").value = localStorage[LS.repo] || "xtcpete/boc-quota-monitor"; $("#s-token").value = localStorage[LS.token] || ""; $("#settings").showModal(); };
+$("#settings").addEventListener("close", () => {
+  if ($("#settings").returnValue !== "ok") return;
+  localStorage[LS.repo] = $("#s-repo").value.trim() || "xtcpete/boc-quota-monitor";
+  localStorage[LS.token] = $("#s-token").value.trim();
+  loadWatchlist();
+});
+
+(async () => {
+  try {
+    const d = await (await fetch("products_all.json", { cache: "no-cache" })).json();
+    all = d.products || [];
+    $("#updated").textContent = `数据更新于 ${d.updated_at || "未知"}`;
+    if (d.sample) status("当前是示例数据，真实产品列表接入后会自动替换");
+  } catch (e) { status("产品数据读取失败：" + e.message, true); }
+  fillSelect($("#f-form"), "形态", "form"); fillSelect($("#f-risk"), "风险", "risk");
+  fillSelect($("#f-cur"), "币种", "currency");
+  render(); loadWatchlist();
+})();
+</script>
+</body>
+</html>
