@@ -79,11 +79,6 @@
   .star.on { color:var(--star); }
   .star svg { width:24px; height:24px; }
   .empty { padding:48px; text-align:center; color:var(--muted); }
-  #savebar { position:fixed; left:50%; bottom:max(16px, env(safe-area-inset-bottom)); transform:translate(-50%, 140%); z-index:20;
-    width:min(560px, calc(100% - 24px)); border-radius:999px; padding:8px 8px 8px 20px; display:flex; gap:8px; align-items:center;
-    background:var(--glass-strong); transition:transform .25s cubic-bezier(.2,.8,.2,1); }
-  #savebar.show { transform:translate(-50%, 0); }
-  #dirty-text { flex:1; font-size:14px; }
   .btn { height:40px; padding:0 18px; border-radius:999px; border:1px solid var(--glass-line); background:transparent; color:var(--text);
     font:inherit; font-weight:600; cursor:pointer; }
   .btn.primary { background:var(--primary); border-color:var(--primary); color:#fff; box-shadow:0 4px 14px rgba(194,24,91,.35); }
@@ -148,11 +143,6 @@
     <div id="empty" class="empty" hidden>没有符合条件的产品</div>
   </div>
 </main>
-<div id="savebar" class="glass">
-  <span id="dirty-text"></span>
-  <button id="discard" class="btn">撤销</button>
-  <button id="save" class="btn primary">保存</button>
-</div>
 
 <dialog id="settings">
   <form method="dialog">
@@ -237,19 +227,11 @@ function toggle(code) {
   if (hit) hit.watch = !hit.watch;
   else items.push({ code, name: p.name, keywords: [shortName(p.name)], watch: true });
   render();
+  queueSave();
 }
 
 function dump() { return JSON.stringify(watchlist?.products || []); }
-function updateDirty() {
-  const dirty = watchlist && dump() !== original;
-  $("#savebar").classList.toggle("show", !!dirty);
-  if (dirty) {
-    const before = new Set(JSON.parse(original).filter(p => p.watch).map(p => String(p.code)));
-    const now = watchedCodes();
-    const add = [...now].filter(c => !before.has(c)).length, del = [...before].filter(c => !now.has(c)).length;
-    $("#dirty-text").textContent = `未保存：关注 +${add}，取消 ${del}`;
-  }
-}
+function updateDirty() {}
 
 async function api(op, extra = {}) {
   if (!API) throw new Error("还没配置清单服务地址（config.js）");
@@ -281,20 +263,32 @@ async function loadWatchlist() {
   showUser(); render();
 }
 
+let saveTimer = null, saving = false, again = false;
+function queueSave() {
+  clearTimeout(saveTimer);
+  status("保存中…");
+  saveTimer = setTimeout(save, 500); // 连续点几下只保存一次
+}
 async function save() {
-  $("#save").disabled = true; status("保存中…");
+  if (saving) { again = true; return; }
+  saving = true;
+  const snapshot = dump();
   try {
-    await api("save", { products: watchlist.products });
-    original = dump(); status("已保存，下一次定时检查开始生效");
-  } catch (e) { status("保存失败：" + e.message, true); }
-  $("#save").disabled = false; render();
+    await api("save", { products: JSON.parse(snapshot) });
+    original = snapshot;
+    status(again ? "保存中…" : "已保存");
+  } catch (e) {
+    watchlist = { products: JSON.parse(original) }; // 保存失败就恢复到上次保存成功的状态
+    status("保存失败，已恢复：" + e.message, true);
+    render();
+  }
+  saving = false;
+  if (again) { again = false; save(); }
 }
 
 $("#rows").addEventListener("click", e => { const b = e.target.closest(".star"); if (b) toggle(b.dataset.code); });
 ["#q", "#f-form", "#f-risk", "#f-cur", "#f-watched"].forEach(s => $(s).addEventListener("input", render));
 $("#sort").addEventListener("input", () => { const [k, d] = $("#sort").value.split(":"); sortKey = k || null; sortDir = Number(d) || 1; render(); });
-$("#discard").onclick = () => { watchlist = { products: JSON.parse(original) }; render(); };
-$("#save").onclick = save;
 const openLogin = () => { $("#s-id").value = localStorage[LS.id] || ""; $("#s-code").value = ""; $("#s-logout").hidden = !me; $("#settings").showModal(); };
 $("#settings-btn").onclick = openLogin;
 $("#who").onclick = openLogin;
