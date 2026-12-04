@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#eef2ff">
 <title>中银理财产品 · 关注清单</title>
-<script src="js-yaml.min.js"></script>
+<script src="config.js"></script>
 <style>
   :root {
     --bg1:#eef2ff; --bg2:#fdf2f8; --bg3:#ecfeff;
@@ -37,6 +37,9 @@
   .icon-btn { width:40px; height:40px; border-radius:50%; border:none; background:transparent; color:var(--text);
     display:grid; place-items:center; cursor:pointer; flex:none; transition:background .15s; }
   .icon-btn svg { width:22px; height:22px; }
+  .who { height:34px; padding:0 14px; border-radius:999px; border:1px solid var(--glass-line); background:var(--glass-strong);
+    color:var(--muted); font:inherit; font-size:13px; cursor:pointer; white-space:nowrap; max-width:45vw; overflow:hidden; text-overflow:ellipsis; }
+  .who.on { color:var(--primary); border-color:var(--primary); background:var(--primary-soft); font-weight:600; }
   .search { display:flex; align-items:center; gap:8px; background:var(--glass-strong); border-radius:999px; padding:0 14px; height:44px;
     border:1px solid var(--glass-line); }
   .search svg { width:18px; height:18px; color:var(--muted); flex:none; }
@@ -113,8 +116,9 @@
   <div class="head glass">
     <div class="title-row">
       <h1>中银理财产品</h1>
-      <button id="settings-btn" class="icon-btn" title="设置" aria-label="设置">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.6 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.6a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      <button id="who" class="who">未登录</button>
+      <button id="settings-btn" class="icon-btn" title="登录 / 切换用户" aria-label="登录">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>
       </button>
     </div>
     <label class="search">
@@ -152,24 +156,27 @@
 
 <dialog id="settings">
   <form method="dialog">
-    <h3 style="margin-top:0">连接你的监测仓库</h3>
-    <p class="hint">关注清单保存在私有仓库的 products.yaml 里，定时任务按它推送。网页需要一个只能改这个仓库的 GitHub token，只保存在这台设备的浏览器里，不会上传到别处。</p>
-    <label>仓库</label>
-    <input id="s-repo" type="text" placeholder="xtcpete/boc-quota-monitor">
-    <label>GitHub token</label>
-    <input id="s-token" type="password" placeholder="github_pat_...">
-    <p class="hint">创建方法：GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token；Repository access 只选 boc-quota-monitor；Permissions 里 Contents 选 Read and write。</p>
-    <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:12px">
-      <button value="cancel" class="btn">取消</button>
-      <button id="s-ok" value="ok" class="btn primary">保存并连接</button>
+    <h3>登录我的关注清单</h3>
+    <p class="hint">每个人用自己的用户名和口令登录，只能看到和修改自己的清单。口令向管理员要。登录信息只保存在这台设备的浏览器里。</p>
+    <label>用户名</label>
+    <input id="s-id" type="text" autocomplete="username" autocapitalize="off" placeholder="例如 gonglin">
+    <label>口令</label>
+    <input id="s-code" type="password" autocomplete="current-password">
+    <div style="display:flex;gap:8px;justify-content:space-between;margin-top:18px">
+      <button id="s-logout" value="logout" class="btn">退出登录</button>
+      <span style="display:flex;gap:8px">
+        <button value="cancel" class="btn">取消</button>
+        <button id="s-ok" value="ok" class="btn primary">登录</button>
+      </span>
     </div>
   </form>
 </dialog>
 
 <script>
 const $ = s => document.querySelector(s);
-const LS = { repo: "bocwm.repo", token: "bocwm.token" };
-let all = [], watchlist = null, original = "", sha = null, yamlDoc = null, sortKey = null, sortDir = 1;
+const LS = { id: "bocwm.id", code: "bocwm.code" };
+const API = (window.BOC_CONFIG && window.BOC_CONFIG.api || "").replace(/\/$/, "");
+let all = [], watchlist = null, original = "", sortKey = null, sortDir = 1, me = null;
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
 const fmtAmt = v => v == null || v === "" ? "" : Number(v).toLocaleString("zh-CN");
@@ -223,7 +230,7 @@ function render() {
 }
 
 function toggle(code) {
-  if (!watchlist) { $("#settings").showModal(); return; }
+  if (!watchlist) { openLogin(); return; }
   const p = all.find(x => String(x.code) === code);
   const items = watchlist.products;
   const hit = items.find(x => String(x.code) === code);
@@ -232,58 +239,53 @@ function toggle(code) {
   render();
 }
 
-function dump() {
-  const header = "# 关注的产品清单，可以在网页上勾选，也可以直接编辑。\n# watch: true 关注；keywords 是公告标题里认出这个产品用的词。\n";
-  return header + jsyaml.dump(watchlist, { lineWidth: -1, quotingType: '"' });
-}
+function dump() { return JSON.stringify(watchlist?.products || []); }
 function updateDirty() {
   const dirty = watchlist && dump() !== original;
   $("#savebar").classList.toggle("show", !!dirty);
   if (dirty) {
-    const before = new Set((jsyaml.load(original)?.products || []).filter(p => p.watch).map(p => String(p.code)));
+    const before = new Set(JSON.parse(original).filter(p => p.watch).map(p => String(p.code)));
     const now = watchedCodes();
     const add = [...now].filter(c => !before.has(c)).length, del = [...before].filter(c => !now.has(c)).length;
     $("#dirty-text").textContent = `未保存：关注 +${add}，取消 ${del}`;
   }
 }
 
-async function gh(path, opts = {}) {
-  const r = await fetch(`https://api.github.com/repos/${localStorage[LS.repo]}/${path}`, {
-    ...opts, headers: { Authorization: `Bearer ${localStorage[LS.token]}`, Accept: "application/vnd.github+json", ...(opts.headers || {}) } });
-  if (!r.ok) throw new Error(`GitHub ${r.status}：${(await r.json().catch(() => ({}))).message || ""}`);
-  return r.json();
+async function api(op, extra = {}) {
+  if (!API) throw new Error("还没配置清单服务地址（config.js）");
+  const r = await fetch(`${API}/${op}`, { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ id: localStorage[LS.id], code: localStorage[LS.code], ...extra }) });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw Object.assign(new Error(j.error || `服务出错 ${r.status}`), { status: r.status });
+  return j;
 }
-const b64dec = s => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g, "")), c => c.charCodeAt(0)));
-const b64enc = s => btoa(String.fromCharCode(...new TextEncoder().encode(s)));
+
+function showUser() {
+  $("#who").textContent = me ? `${me.name} 的关注` : "未登录";
+  $("#who").classList.toggle("on", !!me);
+}
 
 async function loadWatchlist() {
-  if (!localStorage[LS.token] || !localStorage[LS.repo]) { status("未连接仓库，点“设置”连接后才能保存关注"); return; }
+  if (!localStorage[LS.id] || !localStorage[LS.code]) { me = null; watchlist = null; showUser(); status("点右上角登录后可以关注产品"); render(); return; }
   status("读取关注清单…");
   try {
-    const f = await gh("contents/products.yaml");
-    sha = f.sha; original = b64dec(f.content);
-    watchlist = jsyaml.load(original) || {}; watchlist.products ||= [];
-    original = dump(); // 规范化，避免只因格式不同就显示“未保存”
-    yamlDoc = b64dec(f.content);
-    status("已连接 " + localStorage[LS.repo]);
-  } catch (e) { status("读取失败：" + e.message, true); }
-  render();
+    const j = await api("load");
+    me = { id: j.id, name: j.name };
+    watchlist = { products: j.products || [] }; original = dump();
+    status("");
+  } catch (e) {
+    me = null; watchlist = null;
+    if (e.status === 401) { localStorage.removeItem(LS.code); status("用户名或口令不对，请重新登录", true); }
+    else status("读取失败：" + e.message, true);
+  }
+  showUser(); render();
 }
 
 async function save() {
   $("#save").disabled = true; status("保存中…");
   try {
-    const cur = await gh("contents/products.yaml"); // 先取最新，避免覆盖别处的修改
-    if (cur.sha !== sha) {
-      const latest = jsyaml.load(b64dec(cur.content)) || {};
-      const mine = new Map(watchlist.products.map(p => [String(p.code), p]));
-      for (const p of latest.products || []) if (!mine.has(String(p.code))) watchlist.products.push(p);
-      for (const k of Object.keys(latest)) if (k !== "products" && !(k in watchlist)) watchlist[k] = latest[k];
-    }
-    const text = dump();
-    const r = await gh("contents/products.yaml", { method: "PUT", body: JSON.stringify({
-      message: "网页更新关注清单", content: b64enc(text), sha: cur.sha }) });
-    sha = r.content.sha; original = text; status("已保存，下一次定时检查开始生效");
+    await api("save", { products: watchlist.products });
+    original = dump(); status("已保存，下一次定时检查开始生效");
   } catch (e) { status("保存失败：" + e.message, true); }
   $("#save").disabled = false; render();
 }
@@ -291,13 +293,17 @@ async function save() {
 $("#rows").addEventListener("click", e => { const b = e.target.closest(".star"); if (b) toggle(b.dataset.code); });
 ["#q", "#f-form", "#f-risk", "#f-cur", "#f-watched"].forEach(s => $(s).addEventListener("input", render));
 $("#sort").addEventListener("input", () => { const [k, d] = $("#sort").value.split(":"); sortKey = k || null; sortDir = Number(d) || 1; render(); });
-$("#discard").onclick = () => { watchlist = jsyaml.load(original); render(); };
+$("#discard").onclick = () => { watchlist = { products: JSON.parse(original) }; render(); };
 $("#save").onclick = save;
-$("#settings-btn").onclick = () => { $("#s-repo").value = localStorage[LS.repo] || "xtcpete/boc-quota-monitor"; $("#s-token").value = localStorage[LS.token] || ""; $("#settings").showModal(); };
+const openLogin = () => { $("#s-id").value = localStorage[LS.id] || ""; $("#s-code").value = ""; $("#s-logout").hidden = !me; $("#settings").showModal(); };
+$("#settings-btn").onclick = openLogin;
+$("#who").onclick = openLogin;
 $("#settings").addEventListener("close", () => {
-  if ($("#settings").returnValue !== "ok") return;
-  localStorage[LS.repo] = $("#s-repo").value.trim() || "xtcpete/boc-quota-monitor";
-  localStorage[LS.token] = $("#s-token").value.trim();
+  const v = $("#settings").returnValue;
+  if (v === "logout") { localStorage.removeItem(LS.id); localStorage.removeItem(LS.code); loadWatchlist(); return; }
+  if (v !== "ok") return;
+  localStorage[LS.id] = $("#s-id").value.trim().toLowerCase();
+  localStorage[LS.code] = $("#s-code").value;
   loadWatchlist();
 });
 
