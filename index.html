@@ -12,12 +12,12 @@
     --glass:rgba(255,255,255,.62); --glass-strong:rgba(255,255,255,.82); --glass-line:rgba(255,255,255,.7);
     --shadow:0 8px 32px rgba(31,41,55,.10), 0 1px 2px rgba(31,41,55,.06);
     --text:#111827; --muted:#6b7280; --primary:#c2185b; --primary-soft:rgba(194,24,91,.10);
-    --star:#f59e0b; --radius:20px;
+    --star:#f59e0b; --radius:20px; --menu-bg:rgba(255,255,255,.94);
   }
   @media (prefers-color-scheme: dark) {
     :root { --bg1:#0f172a; --bg2:#1e1b4b; --bg3:#042f2e; --glass:rgba(30,41,59,.55); --glass-strong:rgba(30,41,59,.85);
       --glass-line:rgba(255,255,255,.10); --text:#f1f5f9; --muted:#94a3b8; --primary:#f472b6; --primary-soft:rgba(244,114,182,.15);
-      --shadow:0 8px 32px rgba(0,0,0,.35); }
+      --shadow:0 8px 32px rgba(0,0,0,.35); --menu-bg:rgba(23,32,51,.97); }
   }
   * { box-sizing:border-box; }
   html { -webkit-text-size-adjust:100%; }
@@ -33,7 +33,7 @@
   header { position:sticky; top:0; z-index:10; padding:max(12px, env(safe-area-inset-top)) 16px 12px; }
   .head { max-width:1080px; margin:0 auto; border-radius:var(--radius); padding:14px 16px; }
   .title-row { display:flex; align-items:center; gap:10px; margin-bottom:12px; }
-  h1 { font-size:19px; font-weight:700; letter-spacing:.2px; margin:0; flex:1; }
+  h1 { font-size:19px; font-weight:700; letter-spacing:.2px; margin:0; flex:1; white-space:nowrap; min-width:0; overflow:hidden; text-overflow:ellipsis; }
   .icon-btn { width:40px; height:40px; border-radius:50%; border:none; background:transparent; color:var(--text);
     display:grid; place-items:center; cursor:pointer; flex:none; transition:background .15s; }
   .icon-btn svg { width:22px; height:22px; }
@@ -50,6 +50,20 @@
     height:34px; padding:0 30px 0 14px; border-radius:999px; border:1px solid var(--glass-line); background:var(--glass-strong)
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2.5'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center; cursor:pointer; }
   .chip-select.active { background-color:var(--primary-soft); border-color:var(--primary); color:var(--primary); font-weight:600; }
+  .chip-select.native { display:none; }
+  .dd-btn { position:relative; }
+  .dd-menu { position:fixed; z-index:50; min-width:160px; max-height:min(60vh, 360px); overflow-y:auto; padding:6px; border-radius:16px;
+    background:var(--menu-bg); border:1px solid var(--glass-line); box-shadow:0 16px 48px rgba(15,23,42,.18);
+    -webkit-backdrop-filter:blur(24px) saturate(180%); backdrop-filter:blur(24px) saturate(180%);
+    scrollbar-width:none; opacity:0; transform:translateY(-4px) scale(.98); transform-origin:top left; pointer-events:none;
+    transition:opacity .14s, transform .14s; }
+  .dd-menu::-webkit-scrollbar { display:none; }
+  .dd-menu.open { opacity:1; transform:none; pointer-events:auto; }
+  .dd-item { display:flex; align-items:center; gap:8px; width:100%; border:none; background:transparent; color:var(--text);
+    font:inherit; font-size:14px; text-align:left; padding:9px 12px; border-radius:10px; cursor:pointer; white-space:nowrap; }
+  .dd-item:hover, .dd-item:focus-visible { background:var(--primary-soft); outline:none; }
+  .dd-item.sel { color:var(--primary); font-weight:600; }
+  .dd-item .ck { width:16px; flex:none; text-align:center; }
   .chip-toggle { padding:0 14px; background-image:none; display:inline-flex; align-items:center; gap:6px; }
   .chip-toggle input { display:none; }
   .chip-toggle:has(input:checked) { background:var(--primary-soft); border-color:var(--primary); color:var(--primary); font-weight:600; }
@@ -107,6 +121,9 @@
   .switch { margin-top:4px !important; }
   #np .hint + .switch { margin-bottom:4px !important; }
   @media (max-width: 760px) {
+    h1 { font-size:18px; }
+    .title-row { gap:4px; }
+    .who { max-width:34vw; padding:0 10px; }
     header { position:relative; padding-left:10px; padding-right:10px; }
     main { padding-left:10px; padding-right:10px; }
     .list-head { display:none; }
@@ -228,7 +245,7 @@ function watchedCodes() { return new Set((watchlist?.products || []).filter(p =>
 function render() {
   const words = $("#q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const f = { form: $("#f-form").value, risk: $("#f-risk").value, currency: $("#f-cur").value };
-  ["#f-form", "#f-risk", "#f-cur", "#sort"].forEach(s => $(s).classList.toggle("active", !!$(s).value));
+  ["#f-form", "#f-risk", "#f-cur", "#sort"].forEach(s => $(s)._sync && $(s)._sync());
   const onlyW = $("#f-watched").checked, w = watchedCodes();
   let list = all.filter(p => {
     const hay = (p.name + " " + p.code).toLowerCase();
@@ -363,6 +380,54 @@ $("#np").addEventListener("close", async () => {
   catch (e) { status("保存失败：" + e.message, true); }
 });
 
+// ---------- 自定义下拉菜单（替代系统原生下拉，统一风格） ----------
+let openMenu = null, openBtn = null;
+function closeMenu() { if (openMenu) { openMenu.classList.remove("open"); openMenu = null; openBtn = null; } }
+function placeMenu() {
+  if (!openMenu || !openBtn) return;
+  const r = openBtn.getBoundingClientRect(), w = Math.max(160, r.width);
+  openMenu.style.minWidth = w + "px";
+  openMenu.style.left = Math.max(8, Math.min(r.left, window.innerWidth - w - 8)) + "px";
+  openMenu.style.top = (r.bottom + 6) + "px";
+}
+function enhanceSelect(sel) {
+  sel.classList.add("native");
+  const btn = document.createElement("button");
+  btn.type = "button"; btn.className = "chip-select dd-btn";
+  const menu = document.createElement("div");
+  menu.className = "dd-menu"; menu.setAttribute("role", "listbox");
+  sel.after(btn); document.body.appendChild(menu);
+  const prefix = () => (sel.options[0]?.textContent.split("：")[0] || "");
+  const itemText = o => o.value ? o.textContent : (o.textContent.split("：")[1] || o.textContent);
+  const sync = () => {
+    const o = sel.options[sel.selectedIndex];
+    btn.textContent = !o ? "" : o.value ? `${prefix()}：${o.textContent}` : o.textContent;
+    btn.classList.toggle("active", !!sel.value);
+    btn.hidden = sel.hidden;
+    menu.innerHTML = [...sel.options].map(o =>
+      `<button type="button" class="dd-item ${o.value === sel.value ? "sel" : ""}" data-v="${esc(o.value)}"><span class="ck">${o.value === sel.value ? "✓" : ""}</span>${esc(itemText(o))}</button>`).join("");
+  };
+  btn.addEventListener("click", e => {
+    e.stopPropagation();
+    if (openMenu === menu) { closeMenu(); return; }
+    closeMenu(); sync();
+    btn.scrollIntoView({ block: "nearest", inline: "nearest" });
+    openMenu = menu; openBtn = btn; placeMenu();
+    menu.classList.add("open");
+  });
+  menu.addEventListener("click", e => {
+    const it = e.target.closest(".dd-item"); if (!it) return;
+    sel.value = it.dataset.v; closeMenu(); sync();
+    sel.dispatchEvent(new Event("input", { bubbles: true }));
+  });
+  sel._sync = sync; sync();
+}
+document.addEventListener("click", e => { if (openMenu && !openMenu.contains(e.target)) closeMenu(); });
+window.addEventListener("scroll", closeMenu, { passive: true });
+window.addEventListener("resize", closeMenu);
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeMenu(); });
+document.querySelector(".chips").addEventListener("scroll", placeMenu, { passive: true });
+
 const openLogin = () => { $("#s-id").value = localStorage[LS.id] || ""; $("#s-code").value = ""; $("#s-logout").hidden = !me; $("#settings").showModal(); };
 $("#settings-btn").onclick = openLogin;
 $("#who").onclick = openLogin;
@@ -385,6 +450,7 @@ $("#settings").addEventListener("close", () => {
   } catch (e) { status("产品数据读取失败：" + e.message, true); }
   fillSelect($("#f-form"), "形态", "form"); fillSelect($("#f-risk"), "风险", "risk");
   fillSelect($("#f-cur"), "币种", "currency");
+  ["#f-form", "#f-risk", "#f-cur", "#sort"].forEach(s => enhanceSelect($(s)));
   render(); loadWatchlist();
 })();
 </script>
