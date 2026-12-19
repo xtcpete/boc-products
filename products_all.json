@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19 01:40（北京时间）",
- "total": 2956,
+ "updated_at": "2026-12-19 11:56（北京时间）",
+ "total": 2951,
  "products": [
   {
    "code": "HXTT060B",
@@ -8044,17 +8044,6 @@
    "currency": "人民币"
   },
   {
-   "code": "WFZQMBY2612",
-   "name": "中银理财-稳富固收增强目标盈封闭式2026年12期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.012457",
-   "acc_nav": "1.012457",
-   "nav_date": "2026-12-10",
-   "form": "封闭",
-   "currency": "人民币"
-  },
-  {
    "code": "YIXTT062C",
    "name": "中银理财-怡享天天62号",
    "risk": "R1低风险",
@@ -8063,6 +8052,17 @@
    "acc_nav": "",
    "nav_date": "2026-12-16",
    "form": "现金管理",
+   "currency": "人民币"
+  },
+  {
+   "code": "WFZQMBY2612",
+   "name": "中银理财-稳富固收增强目标盈封闭式2026年12期",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.012457",
+   "acc_nav": "1.012457",
+   "nav_date": "2026-12-10",
+   "form": "封闭",
    "currency": "人民币"
   },
   {
@@ -8370,17 +8370,6 @@
    "nav": "1.000459",
    "acc_nav": "1.000459",
    "nav_date": "2026-12-10",
-   "form": "封闭",
-   "currency": "人民币"
-  },
-  {
-   "code": "WFBYZQBO2632",
-   "name": "中银理财-稳富博弈固收增强二元策略封闭式2026年第32期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.004383",
-   "acc_nav": "1.004383",
-   "nav_date": "2026-12-17",
    "form": "封闭",
    "currency": "人民币"
   },
@@ -8924,17 +8913,6 @@
    "currency": "人民币"
   },
   {
-   "code": "WFBYZQBO2630",
-   "name": "中银理财-稳富博弈固收增强二元策略封闭式2026年第30期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.005074",
-   "acc_nav": "1.005074",
-   "nav_date": "2026-12-17",
-   "form": "封闭",
-   "currency": "人民币"
-  },
-  {
    "code": "WFBYZQBO2628",
    "name": "中银理财-稳富博弈固收增强二元策略封闭式2026年第28期",
    "risk": "R2中低风险",
@@ -9177,17 +9155,6 @@
    "currency": "人民币"
   },
   {
-   "code": "ESGYXZQ2026048",
-   "name": "中银理财-ESG优享固收增强优嘉封闭式2026年048期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.009902",
-   "acc_nav": "1.009902",
-   "nav_date": "2026-12-10",
-   "form": "封闭",
-   "currency": "人民币"
-  },
-  {
    "code": "CYQWFZQ270D01A",
    "name": "中银理财-稳富固收增强打新策略270天持有期",
    "risk": "R2中低风险",
@@ -9210,23 +9177,12 @@
    "currency": "人民币"
   },
   {
-   "code": "WFZQSJ202619",
-   "name": "中银理财-稳富固收增强优嘉A202619",
+   "code": "ESGYXZQ2026048",
+   "name": "中银理财-ESG优享固收增强优嘉封闭式2026年048期",
    "risk": "R2中低风险",
    "min_amount": 1.0,
-   "nav": "1.005282",
-   "acc_nav": "1.005282",
-   "nav_date": "2026-12-10",
-   "form": "其他",
-   "currency": "人民币"
-  },
-  {
-   "code": "WFZQMBY2610",
-   "name": "中银理财-稳富固收增强目标盈封闭式2026年10期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.011568",
-   "acc_nav": "1.011568",
+   "nav": "1.009902",
+   "acc_nav": "1.009902",
    "nav_date": "2026-12-10",
    "form": "封闭",
    "currency": "人民币"
@@ -9240,6 +9196,17 @@
    "acc_nav": "1.021331",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
+   "code": "WFZQSJ202619",
+   "name": "中银理财-稳富固收增强优嘉A202619",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.005282",
+   "acc_nav": "1.005282",
+   "nav_date": "2026-12-10",
+   "form": "其他",
    "currency": "人民币"
   },
   {
@@ -9316,17 +9283,6 @@
    "nav": "1.001332",
    "acc_nav": "1.001332",
    "nav_date": "2026-12-10",
-   "form": "封闭",
-   "currency": "人民币"
-  },
-  {
-   "code": "WFBYZQBO2622",
-   "name": "中银理财-稳富博弈固收增强二元策略封闭式2026年第22期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.005344",
-   "acc_nav": "1.005344",
-   "nav_date": "2026-12-17",
    "form": "封闭",
    "currency": "人民币"
   },
@@ -9705,23 +9661,12 @@
    "currency": "人民币"
   },
   {
-   "code": "WFBYZQBO2626",
-   "name": "中银理财-稳富博弈固收增强二元策略封闭式2026年第26期",
+   "code": "CYQWF7D22A",
+   "name": "中银理财-稳富7天持有期22号",
    "risk": "R2中低风险",
    "min_amount": 1.0,
-   "nav": "1.004426",
-   "acc_nav": "1.004426",
-   "nav_date": "2026-12-17",
-   "form": "封闭",
-   "currency": "人民币"
-  },
-  {
-   "code": "CYQWFXY180D6A",
-   "name": "中银理财-稳富鑫远固收增强180天持有期6号",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.010615",
-   "acc_nav": "1.010615",
+   "nav": "1.010773",
+   "acc_nav": "1.010773",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
@@ -9738,17 +9683,6 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQWF7D22A",
-   "name": "中银理财-稳富7天持有期22号",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.010773",
-   "acc_nav": "1.010773",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
    "code": "LXTT06N",
    "name": "中银理财-乐享天天6号",
    "risk": "R1低风险",
@@ -9760,23 +9694,23 @@
    "currency": "人民币"
   },
   {
+   "code": "CYQWFXY180D6A",
+   "name": "中银理财-稳富鑫远固收增强180天持有期6号",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.010615",
+   "acc_nav": "1.010615",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
    "code": "CYQZFCXQD180DA",
    "name": "中银理财-智富创新驱动180天持有期",
    "risk": "R3中风险",
    "min_amount": 1000.0,
    "nav": "1.009207",
    "acc_nav": "1.009207",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
-   "code": "CYQWFZQZSLD30D2A",
-   "name": "中银理财-稳富固收增强指数轮动策略30天持有期2号",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.022338",
-   "acc_nav": "1.022338",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
@@ -9793,14 +9727,14 @@
    "currency": "人民币"
   },
   {
-   "code": "WFZQ2026047",
-   "name": "中银理财-稳富固收增强磐石封闭式2026年047期",
+   "code": "CYQWFZQZSLD30D2A",
+   "name": "中银理财-稳富固收增强指数轮动策略30天持有期2号",
    "risk": "R2中低风险",
    "min_amount": 1.0,
-   "nav": "1.019784",
-   "acc_nav": "1.019784",
-   "nav_date": "2026-12-10",
-   "form": "封闭",
+   "nav": "1.022338",
+   "acc_nav": "1.022338",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
    "currency": "人民币"
   },
   {
@@ -10046,14 +9980,14 @@
    "currency": "人民币"
   },
   {
-   "code": "WFZQSJ202617",
-   "name": "中银理财-稳富固收增强优嘉A202617",
+   "code": "WFBYZQBO2621",
+   "name": "中银理财-稳富博弈固收增强二元策略封闭式2026年第21期",
    "risk": "R2中低风险",
    "min_amount": 1.0,
-   "nav": "1.011428",
-   "acc_nav": "1.011428",
+   "nav": "1.002647",
+   "acc_nav": "1.002647",
    "nav_date": "2026-12-10",
-   "form": "其他",
+   "form": "封闭",
    "currency": "人民币"
   },
   {
@@ -10090,14 +10024,14 @@
    "currency": "人民币"
   },
   {
-   "code": "WFBYZQBO2621",
-   "name": "中银理财-稳富博弈固收增强二元策略封闭式2026年第21期",
+   "code": "WFZQSJ202617",
+   "name": "中银理财-稳富固收增强优嘉A202617",
    "risk": "R2中低风险",
    "min_amount": 1.0,
-   "nav": "1.002647",
-   "acc_nav": "1.002647",
+   "nav": "1.011428",
+   "acc_nav": "1.011428",
    "nav_date": "2026-12-10",
-   "form": "封闭",
+   "form": "其他",
    "currency": "人民币"
   },
   {
@@ -10178,39 +10112,6 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQWFDY270DA",
-   "name": "中银理财-稳富固收增强全球多元策略270天持有期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.001332",
-   "acc_nav": "1.001332",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
-   "code": "CYQWFZDJQ30D02A",
-   "name": "中银理财-稳富中短久期30天持有期2号",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.021556",
-   "acc_nav": "1.021556",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
-   "code": "CYQWFZQQQPZ14D05A",
-   "name": "中银理财-稳富固收增强全球配置14天持有期5号",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.019033",
-   "acc_nav": "1.019033",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
    "code": "ESGYXZQ2026041",
    "name": "中银理财-ESG优享固收增强优嘉封闭式2026年041期",
    "risk": "R2中低风险",
@@ -10244,10 +10145,43 @@
    "currency": "人民币"
   },
   {
-   "code": "LXTTJGZS10B",
-   "name": "（机构专属）中银理财-乐享天天10号",
+   "code": "CYQWFZQQQPZ14D05A",
+   "name": "中银理财-稳富固收增强全球配置14天持有期5号",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.019033",
+   "acc_nav": "1.019033",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
+   "code": "CYQWFZDJQ30D02A",
+   "name": "中银理财-稳富中短久期30天持有期2号",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.021556",
+   "acc_nav": "1.021556",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
+   "code": "CYQWFDY270DA",
+   "name": "中银理财-稳富固收增强全球多元策略270天持有期",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.001332",
+   "acc_nav": "1.001332",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
+   "code": "LXTTJGZS18C",
+   "name": "（机构专属）中银理财-乐享天天18号",
    "risk": "R1低风险",
-   "min_amount": 1000000000.0,
+   "min_amount": 1.0,
    "nav": "",
    "acc_nav": "",
    "nav_date": "2026-12-16",
@@ -10266,10 +10200,10 @@
    "currency": "人民币"
   },
   {
-   "code": "LXTTJGZS18C",
-   "name": "（机构专属）中银理财-乐享天天18号",
+   "code": "LXTTJGZS10B",
+   "name": "（机构专属）中银理财-乐享天天10号",
    "risk": "R1低风险",
-   "min_amount": 1.0,
+   "min_amount": 1000000000.0,
    "nav": "",
    "acc_nav": "",
    "nav_date": "2026-12-16",
@@ -10310,34 +10244,12 @@
    "currency": "人民币"
   },
   {
-   "code": "WFBYZQBO2619",
-   "name": "中银理财-稳富博弈固收增强二元策略封闭式2026年第19期",
+   "code": "CYQWF30D26A",
+   "name": "中银理财-稳富30天持有期26号",
    "risk": "R2中低风险",
    "min_amount": 1.0,
-   "nav": "1.004016",
-   "acc_nav": "1.004016",
-   "nav_date": "2026-12-10",
-   "form": "封闭",
-   "currency": "人民币"
-  },
-  {
-   "code": "CYQWF90D23A",
-   "name": "中银理财-稳富90天持有期23号",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.023944",
-   "acc_nav": "1.023944",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
-   "code": "CYQWF90D22A",
-   "name": "中银理财-稳富90天持有期22号",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.018972",
-   "acc_nav": "1.018972",
+   "nav": "1.016066",
+   "acc_nav": "1.016066",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
@@ -10354,12 +10266,23 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQWF30D26A",
-   "name": "中银理财-稳富30天持有期26号",
+   "code": "CYQWF90D23A",
+   "name": "中银理财-稳富90天持有期23号",
    "risk": "R2中低风险",
    "min_amount": 1.0,
-   "nav": "1.016066",
-   "acc_nav": "1.016066",
+   "nav": "1.023944",
+   "acc_nav": "1.023944",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
+   "code": "WFZQ180D09A",
+   "name": "中银理财-稳富固收增强180天持有期09",
+   "risk": "R2中低风险",
+   "min_amount": 1000000.0,
+   "nav": "1.014725",
+   "acc_nav": "1.014725",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
@@ -10596,6 +10519,17 @@
    "currency": "人民币"
   },
   {
+   "code": "WFXY30D3B",
+   "name": "中银理财-稳富鑫远固收增强30天持有期3号",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.010945",
+   "acc_nav": "1.010945",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
    "code": "WFQQPZ60D5B",
    "name": "中银理财-稳富固收增强全球配置60天持有期5号",
    "risk": "R2中低风险",
@@ -10613,17 +10547,6 @@
    "min_amount": 1.0,
    "nav": "1.018716",
    "acc_nav": "1.018716",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
-   "code": "WFXY30D3B",
-   "name": "中银理财-稳富鑫远固收增强30天持有期3号",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.010945",
-   "acc_nav": "1.010945",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
@@ -10783,17 +10706,6 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQWFZQHLCL180DB",
-   "name": "中银理财-稳富固收增强红利策略180天持有期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.045764",
-   "acc_nav": "1.045764",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
    "code": "CYQWFXY30D5A",
    "name": "中银理财-稳富鑫远固收增强30天持有期5号",
    "risk": "R2中低风险",
@@ -10805,12 +10717,12 @@
    "currency": "人民币"
   },
   {
-   "code": "WFZQ3M2C",
-   "name": "中银理财-稳富固收增强90天持有期2",
+   "code": "CYQWFZQHLCL180DB",
+   "name": "中银理财-稳富固收增强红利策略180天持有期",
    "risk": "R2中低风险",
    "min_amount": 1.0,
-   "nav": "1.033178",
-   "acc_nav": "1.033178",
+   "nav": "1.045764",
+   "acc_nav": "1.045764",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
@@ -10827,12 +10739,12 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQZFZSLD270DA",
-   "name": "中银理财-智富指数轮动策略270天持有期",
-   "risk": "R3中风险",
-   "min_amount": 1000.0,
-   "nav": "1.003900",
-   "acc_nav": "1.003900",
+   "code": "WFZQ3M2C",
+   "name": "中银理财-稳富固收增强90天持有期2",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.033178",
+   "acc_nav": "1.033178",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
@@ -10849,6 +10761,28 @@
    "currency": "人民币"
   },
   {
+   "code": "CYQZFZSLD270DA",
+   "name": "中银理财-智富指数轮动策略270天持有期",
+   "risk": "R3中风险",
+   "min_amount": 1000.0,
+   "nav": "1.003900",
+   "acc_nav": "1.003900",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
+   "code": "CYQWFQQPZ60DA",
+   "name": "中银理财-稳富全球配置60天持有期",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.012843",
+   "acc_nav": "1.012843",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
    "code": "WFZQ2026016",
    "name": "（对公专属）中银理财-稳富固收增强优加封闭式2026年016期",
    "risk": "R2中低风险",
@@ -10860,23 +10794,23 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQWF30D25A",
-   "name": "中银理财-稳富30天持有期25号",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.019686",
-   "acc_nav": "1.019686",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
    "code": "CYQWF14D15A",
    "name": "中银理财-稳富14天持有期15号",
    "risk": "R2中低风险",
    "min_amount": 1.0,
    "nav": "1.022834",
    "acc_nav": "1.022834",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
+   "code": "CYQWF30D25A",
+   "name": "中银理财-稳富30天持有期25号",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.019686",
+   "acc_nav": "1.019686",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
@@ -11047,23 +10981,23 @@
    "currency": "美元"
   },
   {
-   "code": "LXTTZYUSD01N",
-   "name": "中银理财-美元乐享天天（进阶增益型）",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.194184",
-   "acc_nav": "1.194184",
-   "nav_date": "2026-12-16",
-   "form": "现金管理",
-   "currency": "美元"
-  },
-  {
    "code": "LXTTZYUSD01M",
    "name": "中银理财-美元乐享天天（进阶增益型）",
    "risk": "R2中低风险",
    "min_amount": 1.0,
    "nav": "1.194320",
    "acc_nav": "1.194320",
+   "nav_date": "2026-12-16",
+   "form": "现金管理",
+   "currency": "美元"
+  },
+  {
+   "code": "LXTTZYUSD01N",
+   "name": "中银理财-美元乐享天天（进阶增益型）",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.194184",
+   "acc_nav": "1.194184",
    "nav_date": "2026-12-16",
    "form": "现金管理",
    "currency": "美元"
@@ -11190,39 +11124,6 @@
    "currency": "美元"
   },
   {
-   "code": "ESGYXZQ2026028",
-   "name": "中银理财-ESG优享固收增强优嘉封闭式2026年028期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.014999",
-   "acc_nav": "1.014999",
-   "nav_date": "2026-12-10",
-   "form": "封闭",
-   "currency": "人民币"
-  },
-  {
-   "code": "CYQZFHYLD270DA",
-   "name": "中银理财-智富行业轮动策略270天持有期",
-   "risk": "R3中风险",
-   "min_amount": 1000.0,
-   "nav": "1.015449",
-   "acc_nav": "1.015449",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
-   "code": "CYQWFZDJQ14DA",
-   "name": "中银理财-稳富中短久期14天持有期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.013234",
-   "acc_nav": "1.013234",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
    "code": "0YIXTT137A",
    "name": "中银理财-怡享天天137号",
    "risk": "R1低风险",
@@ -11245,6 +11146,39 @@
    "currency": "美元"
   },
   {
+   "code": "CYQWFZDJQ14DA",
+   "name": "中银理财-稳富中短久期14天持有期",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.013234",
+   "acc_nav": "1.013234",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
+   "code": "CYQZFHYLD270DA",
+   "name": "中银理财-智富行业轮动策略270天持有期",
+   "risk": "R3中风险",
+   "min_amount": 1000.0,
+   "nav": "1.015449",
+   "acc_nav": "1.015449",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
+   "code": "ESGYXZQ2026028",
+   "name": "中银理财-ESG优享固收增强优嘉封闭式2026年028期",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.014999",
+   "acc_nav": "1.014999",
+   "nav_date": "2026-12-10",
+   "form": "封闭",
+   "currency": "人民币"
+  },
+  {
    "code": "QQGPJGBPRKD",
    "name": "中银理财全球配置高评级英镑日日开",
    "risk": "R1低风险",
@@ -11254,17 +11188,6 @@
    "nav_date": "2026-12-16",
    "form": "现金管理",
    "currency": "英镑"
-  },
-  {
-   "code": "QQGPJEURRKD",
-   "name": "中银理财全球配置高评级欧元日日开",
-   "risk": "R1低风险",
-   "min_amount": 1.0,
-   "nav": "1.022813",
-   "acc_nav": "1.022813",
-   "nav_date": "2026-12-16",
-   "form": "现金管理",
-   "currency": "欧元"
   },
   {
    "code": "ESGYXZQ2026023",
@@ -11278,15 +11201,15 @@
    "currency": "人民币"
   },
   {
-   "code": "QQPZ1YO",
-   "name": "中银理财全球配置固收美元1年最短持有期",
-   "risk": "R2中低风险",
+   "code": "QQGPJEURRKD",
+   "name": "中银理财全球配置高评级欧元日日开",
+   "risk": "R1低风险",
    "min_amount": 1.0,
-   "nav": "1.186576",
-   "acc_nav": "1.186576",
+   "nav": "1.022813",
+   "acc_nav": "1.022813",
    "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "美元"
+   "form": "现金管理",
+   "currency": "欧元"
   },
   {
    "code": "QQPZ1YN",
@@ -11295,6 +11218,17 @@
    "min_amount": 1.0,
    "nav": "1.186572",
    "acc_nav": "1.186572",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "美元"
+  },
+  {
+   "code": "QQPZ1YO",
+   "name": "中银理财全球配置固收美元1年最短持有期",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.186576",
+   "acc_nav": "1.186576",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "美元"
@@ -11344,12 +11278,12 @@
    "currency": "人民币"
   },
   {
-   "code": "FZQ368DDS01L",
+   "code": "FZQ368DDS01A",
    "name": "中银理财“福”固收增强368天持有期定期赎回理财产品",
    "risk": "R2中低风险",
    "min_amount": 1.0,
-   "nav": "1.039010",
-   "acc_nav": "1.039010",
+   "nav": "1.039801",
+   "acc_nav": "1.039801",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
@@ -11366,6 +11300,17 @@
    "currency": "人民币"
   },
   {
+   "code": "FZQ368DDS01L",
+   "name": "中银理财“福”固收增强368天持有期定期赎回理财产品",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.039010",
+   "acc_nav": "1.039010",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
    "code": "FZQ3YDS1L",
    "name": "中银理财“福”固收增强3年持有期定期赎回理财产品",
    "risk": "R2中低风险",
@@ -11377,12 +11322,23 @@
    "currency": "人民币"
   },
   {
-   "code": "FZQ368DDS01A",
-   "name": "中银理财“福”固收增强368天持有期定期赎回理财产品",
+   "code": "HXTT12C",
+   "name": "中银理财-惠享天天12号",
+   "risk": "R1低风险",
+   "min_amount": 1.0,
+   "nav": "",
+   "acc_nav": "",
+   "nav_date": "2026-12-16",
+   "form": "现金管理",
+   "currency": "人民币"
+  },
+  {
+   "code": "FZQ3YDS1A",
+   "name": "中银理财“福”固收增强3年持有期定期赎回理财产品",
    "risk": "R2中低风险",
    "min_amount": 1.0,
-   "nav": "1.039801",
-   "acc_nav": "1.039801",
+   "nav": "1.025675",
+   "acc_nav": "1.025675",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
@@ -11531,10 +11487,10 @@
    "currency": "人民币"
   },
   {
-   "code": "YIXTT076B",
-   "name": "中银理财-怡享天天76号",
+   "code": "HXTT018C",
+   "name": "中银理财-惠享天天18号",
    "risk": "R1低风险",
-   "min_amount": 10000.0,
+   "min_amount": 0.01,
    "nav": "",
    "acc_nav": "",
    "nav_date": "2026-12-16",
@@ -11542,10 +11498,10 @@
    "currency": "人民币"
   },
   {
-   "code": "HXTT018C",
-   "name": "中银理财-惠享天天18号",
+   "code": "YIXTT076B",
+   "name": "中银理财-怡享天天76号",
    "risk": "R1低风险",
-   "min_amount": 0.01,
+   "min_amount": 10000.0,
    "nav": "",
    "acc_nav": "",
    "nav_date": "2026-12-16",
@@ -11740,14 +11696,14 @@
    "currency": "人民币"
   },
   {
-   "code": "HXTT39D",
-   "name": "中银理财-惠享天天39号",
-   "risk": "R1低风险",
+   "code": "WFGSZQ270D01J",
+   "name": "中银理财-稳富固收增强270天持有期1号",
+   "risk": "R2中低风险",
    "min_amount": 1.0,
-   "nav": "",
-   "acc_nav": "",
+   "nav": "1.041844",
+   "acc_nav": "1.041844",
    "nav_date": "2026-12-16",
-   "form": "现金管理",
+   "form": "最短持有期",
    "currency": "人民币"
   },
   {
@@ -11784,19 +11740,8 @@
    "currency": "人民币"
   },
   {
-   "code": "WFGSZQ270D01J",
-   "name": "中银理财-稳富固收增强270天持有期1号",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.041844",
-   "acc_nav": "1.041844",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
-   "code": "HXTT33F",
-   "name": "中银理财-惠享天天33号",
+   "code": "HXTT39D",
+   "name": "中银理财-惠享天天39号",
    "risk": "R1低风险",
    "min_amount": 1.0,
    "nav": "",
@@ -11814,6 +11759,17 @@
    "acc_nav": "1.033798",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
+   "code": "HXTT33F",
+   "name": "中银理财-惠享天天33号",
+   "risk": "R1低风险",
+   "min_amount": 1.0,
+   "nav": "",
+   "acc_nav": "",
+   "nav_date": "2026-12-16",
+   "form": "现金管理",
    "currency": "人民币"
   },
   {
@@ -11883,12 +11839,23 @@
    "currency": "人民币"
   },
   {
-   "code": "GHCYQ3MC",
-   "name": "中银理财-稳富（90天持有期）11",
+   "code": "HXTT39C",
+   "name": "中银理财-惠享天天39号",
+   "risk": "R1低风险",
+   "min_amount": 1.0,
+   "nav": "",
+   "acc_nav": "",
+   "nav_date": "2026-12-16",
+   "form": "现金管理",
+   "currency": "人民币"
+  },
+  {
+   "code": "CYQ30D1W",
+   "name": "中银理财-稳富（30天持有期）宁享版1号",
    "risk": "R2中低风险",
    "min_amount": 1.0,
-   "nav": "1.039781",
-   "acc_nav": "1.039781",
+   "nav": "1.075199",
+   "acc_nav": "1.075199",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
@@ -11905,12 +11872,12 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQ30D1W",
-   "name": "中银理财-稳富（30天持有期）宁享版1号",
+   "code": "GHCYQ3MC",
+   "name": "中银理财-稳富（90天持有期）11",
    "risk": "R2中低风险",
    "min_amount": 1.0,
-   "nav": "1.075199",
-   "acc_nav": "1.075199",
+   "nav": "1.039781",
+   "acc_nav": "1.039781",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
@@ -11935,17 +11902,6 @@
    "acc_nav": "",
    "nav_date": "2026-12-16",
    "form": "现金管理",
-   "currency": "人民币"
-  },
-  {
-   "code": "WFZQDXCLRKA",
-   "name": "中银理财-稳富固收增强打新策略日开",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.022599",
-   "acc_nav": "1.022599",
-   "nav_date": "2026-12-16",
-   "form": "每日开放",
    "currency": "人民币"
   },
   {
@@ -11982,17 +11938,6 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQZFZSZQ365DA",
-   "name": "中银理财-智富指数增强策略365天持有期",
-   "risk": "R3中风险",
-   "min_amount": 1000.0,
-   "nav": "1.005418",
-   "acc_nav": "1.005418",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
    "code": "0YIXTT124A",
    "name": "中银理财-怡享天天124号",
    "risk": "R1低风险",
@@ -12015,14 +11960,14 @@
    "currency": "人民币"
   },
   {
-   "code": "HXTT018A",
-   "name": "中银理财-惠享天天18号",
-   "risk": "R1低风险",
-   "min_amount": 1.0,
-   "nav": "",
-   "acc_nav": "",
+   "code": "CYQZFZSZQ365DA",
+   "name": "中银理财-智富指数增强策略365天持有期",
+   "risk": "R3中风险",
+   "min_amount": 1000.0,
+   "nav": "1.005418",
+   "acc_nav": "1.005418",
    "nav_date": "2026-12-16",
-   "form": "现金管理",
+   "form": "最短持有期",
    "currency": "人民币"
   },
   {
@@ -12045,6 +11990,17 @@
    "acc_nav": "1.013482",
    "nav_date": "2026-12-10",
    "form": "其他",
+   "currency": "人民币"
+  },
+  {
+   "code": "HXTT018A",
+   "name": "中银理财-惠享天天18号",
+   "risk": "R1低风险",
+   "min_amount": 1.0,
+   "nav": "",
+   "acc_nav": "",
+   "nav_date": "2026-12-16",
+   "form": "现金管理",
    "currency": "人民币"
   },
   {
@@ -12400,17 +12356,6 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQZFQQDY365DA",
-   "name": "中银理财-智富全球多元策略365天持有期",
-   "risk": "R3中风险",
-   "min_amount": 1000.0,
-   "nav": "1.001898",
-   "acc_nav": "1.001898",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
    "code": "WFZQ2026036",
    "name": "中银理财-稳富固收增强磐石封闭式2026年036期",
    "risk": "R2中低风险",
@@ -12419,17 +12364,6 @@
    "acc_nav": "1.032706",
    "nav_date": "2026-12-10",
    "form": "封闭",
-   "currency": "人民币"
-  },
-  {
-   "code": "CYQWFZQZSLD270DA",
-   "name": "中银理财-稳富固收增强指数轮动策略270天持有期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.021306",
-   "acc_nav": "1.021306",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
    "currency": "人民币"
   },
   {
@@ -12444,6 +12378,28 @@
    "currency": "人民币"
   },
   {
+   "code": "CYQZFQQDY365DA",
+   "name": "中银理财-智富全球多元策略365天持有期",
+   "risk": "R3中风险",
+   "min_amount": 1000.0,
+   "nav": "1.001898",
+   "acc_nav": "1.001898",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
+   "code": "CYQWFZQZSLD270DA",
+   "name": "中银理财-稳富固收增强指数轮动策略270天持有期",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.021306",
+   "acc_nav": "1.021306",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
    "code": "WFZQBYL202602",
    "name": "（长三角-白玉兰）中银理财-稳富固收增强封闭式2026年02期",
    "risk": "R2中低风险",
@@ -12452,28 +12408,6 @@
    "acc_nav": "1.016544",
    "nav_date": "2026-12-10",
    "form": "封闭",
-   "currency": "人民币"
-  },
-  {
-   "code": "WFQQDY60D2A",
-   "name": "中银理财-稳富固收增强全球多元60天持有期2号",
-   "risk": "R2中低风险",
-   "min_amount": 1000000.0,
-   "nav": "1.013984",
-   "acc_nav": "1.013984",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
-   "code": "WFQQDY30D2A",
-   "name": "中银理财-稳富固收增强全球多元30天持有期2号",
-   "risk": "R2中低风险",
-   "min_amount": 1000000.0,
-   "nav": "1.013833",
-   "acc_nav": "1.013833",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
    "currency": "人民币"
   },
   {
@@ -12499,23 +12433,34 @@
    "currency": "人民币"
   },
   {
-   "code": "WFQQPZ270D2A",
-   "name": "中银理财-稳富固收增强全球配置270天持有期2号",
+   "code": "WFQQDY60D2A",
+   "name": "中银理财-稳富固收增强全球多元60天持有期2号",
    "risk": "R2中低风险",
    "min_amount": 1000000.0,
-   "nav": "1.024737",
-   "acc_nav": "1.024737",
+   "nav": "1.013984",
+   "acc_nav": "1.013984",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
   },
   {
-   "code": "WFXY270D4A",
-   "name": "中银理财-稳富鑫远固收增强270天持有期4号",
+   "code": "WFQQDY30D2A",
+   "name": "中银理财-稳富固收增强全球多元30天持有期2号",
    "risk": "R2中低风险",
    "min_amount": 1000000.0,
-   "nav": "1.007524",
-   "acc_nav": "1.007524",
+   "nav": "1.013833",
+   "acc_nav": "1.013833",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
+   "code": "WFXY60D3A",
+   "name": "中银理财-稳富鑫远固收增强60天持有期3号",
+   "risk": "R2中低风险",
+   "min_amount": 1000000.0,
+   "nav": "1.012881",
+   "acc_nav": "1.012881",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
@@ -12532,12 +12477,12 @@
    "currency": "人民币"
   },
   {
-   "code": "WFXY60D3A",
-   "name": "中银理财-稳富鑫远固收增强60天持有期3号",
+   "code": "WFXY270D4A",
+   "name": "中银理财-稳富鑫远固收增强270天持有期4号",
    "risk": "R2中低风险",
    "min_amount": 1000000.0,
-   "nav": "1.012881",
-   "acc_nav": "1.012881",
+   "nav": "1.007524",
+   "acc_nav": "1.007524",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
@@ -12686,6 +12631,17 @@
    "currency": "人民币"
   },
   {
+   "code": "CYQWFZQSZ180DB",
+   "name": "中银理财-稳富固收增强双债策略180天持有期",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.044666",
+   "acc_nav": "1.044666",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
    "code": "CYQWFZQDXCL365DA",
    "name": "中银理财-稳富固收增强打新策略365天持有期",
    "risk": "R2中低风险",
@@ -12708,15 +12664,37 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQWFZQSZ180DB",
-   "name": "中银理财-稳富固收增强双债策略180天持有期",
+   "code": "WFZQBYL202601",
+   "name": "（长三角-白玉兰）中银理财-稳富固收增强封闭式2026年01期",
    "risk": "R2中低风险",
    "min_amount": 1.0,
-   "nav": "1.044666",
-   "acc_nav": "1.044666",
+   "nav": "1.016758",
+   "acc_nav": "1.016758",
+   "nav_date": "2026-12-10",
+   "form": "封闭",
+   "currency": "人民币"
+  },
+  {
+   "code": "WFQQBR180D1B",
+   "name": "中银理财-稳富全球博睿180天持有期1号",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.038288",
+   "acc_nav": "1.038288",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
+  },
+  {
+   "code": "QQGPJUSD1MB",
+   "name": "中银理财全球配置高评级美元1个月最短持有期",
+   "risk": "R1低风险",
+   "min_amount": 1000.0,
+   "nav": "1.030782",
+   "acc_nav": "1.030782",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "美元"
   },
   {
    "code": "QQGPJUSD1MA",
@@ -12739,39 +12717,6 @@
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
-  },
-  {
-   "code": "WFQQBR180D1B",
-   "name": "中银理财-稳富全球博睿180天持有期1号",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.038288",
-   "acc_nav": "1.038288",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
-   "code": "WFZQBYL202601",
-   "name": "（长三角-白玉兰）中银理财-稳富固收增强封闭式2026年01期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.016758",
-   "acc_nav": "1.016758",
-   "nav_date": "2026-12-10",
-   "form": "封闭",
-   "currency": "人民币"
-  },
-  {
-   "code": "QQGPJUSD1MB",
-   "name": "中银理财全球配置高评级美元1个月最短持有期",
-   "risk": "R1低风险",
-   "min_amount": 1000.0,
-   "nav": "1.030782",
-   "acc_nav": "1.030782",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "美元"
   },
   {
    "code": "WFZQ7D1G",
@@ -12818,19 +12763,8 @@
    "currency": "人民币"
   },
   {
-   "code": "ESGYXZQ2026002",
-   "name": "中银理财-ESG优享固收增强优嘉封闭式2026年002期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.016090",
-   "acc_nav": "1.016090",
-   "nav_date": "2026-12-10",
-   "form": "封闭",
-   "currency": "人民币"
-  },
-  {
-   "code": "HXTT32J",
-   "name": "中银理财-惠享天天32号",
+   "code": "LXTT06F",
+   "name": "中银理财-乐享天天6号",
    "risk": "R1低风险",
    "min_amount": 1.0,
    "nav": "",
@@ -12851,14 +12785,25 @@
    "currency": "人民币"
   },
   {
-   "code": "LXTT06F",
-   "name": "中银理财-乐享天天6号",
+   "code": "HXTT32J",
+   "name": "中银理财-惠享天天32号",
    "risk": "R1低风险",
    "min_amount": 1.0,
    "nav": "",
    "acc_nav": "",
    "nav_date": "2026-12-16",
    "form": "现金管理",
+   "currency": "人民币"
+  },
+  {
+   "code": "ESGYXZQ2026002",
+   "name": "中银理财-ESG优享固收增强优嘉封闭式2026年002期",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.016090",
+   "acc_nav": "1.016090",
+   "nav_date": "2026-12-10",
+   "form": "封闭",
    "currency": "人民币"
   },
   {
@@ -12928,25 +12873,14 @@
    "currency": "人民币"
   },
   {
-   "code": "0YIXTT118A",
-   "name": "中银理财-怡享天天118号",
+   "code": "LXTT06D",
+   "name": "中银理财-乐享天天6号",
    "risk": "R1低风险",
-   "min_amount": 0.01,
+   "min_amount": 1.0,
    "nav": "",
    "acc_nav": "",
    "nav_date": "2026-12-16",
    "form": "现金管理",
-   "currency": "人民币"
-  },
-  {
-   "code": "CYQWFZQWJZY180DC",
-   "name": "中银理财-稳富固收增强稳健增益180天持有期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.037242",
-   "acc_nav": "1.037242",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
    "currency": "人民币"
   },
   {
@@ -12961,10 +12895,21 @@
    "currency": "人民币"
   },
   {
-   "code": "LXTT06D",
-   "name": "中银理财-乐享天天6号",
-   "risk": "R1低风险",
+   "code": "CYQWFZQWJZY180DC",
+   "name": "中银理财-稳富固收增强稳健增益180天持有期",
+   "risk": "R2中低风险",
    "min_amount": 1.0,
+   "nav": "1.037242",
+   "acc_nav": "1.037242",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
+   "code": "0YIXTT118A",
+   "name": "中银理财-怡享天天118号",
+   "risk": "R1低风险",
+   "min_amount": 0.01,
    "nav": "",
    "acc_nav": "",
    "nav_date": "2026-12-16",
@@ -13258,12 +13203,12 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQWFZQDXCL14DA",
-   "name": "中银理财-稳富固收增强打新策略14天持有期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.041054",
-   "acc_nav": "1.041054",
+   "code": "CYQZFZSGZ180D06A",
+   "name": "中银理财-智富指数跟踪策略180天持有期06",
+   "risk": "R3中风险",
+   "min_amount": 1000.0,
+   "nav": "1.006703",
+   "acc_nav": "1.006703",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
@@ -13280,12 +13225,12 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQZFZSGZ180D06A",
-   "name": "中银理财-智富指数跟踪策略180天持有期06",
-   "risk": "R3中风险",
-   "min_amount": 1000.0,
-   "nav": "1.006703",
-   "acc_nav": "1.006703",
+   "code": "CYQWFZQDXCL14DA",
+   "name": "中银理财-稳富固收增强打新策略14天持有期",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.041054",
+   "acc_nav": "1.041054",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
@@ -13368,12 +13313,23 @@
    "currency": "美元"
   },
   {
-   "code": "00QQ3MK",
-   "name": "中银理财全球配置固收美元3个月最短持有期",
+   "code": "CYQWFZQDXCL180DA",
+   "name": "中银理财-稳富固收增强打新策略180天持有期",
    "risk": "R2中低风险",
    "min_amount": 1.0,
-   "nav": "1.178195",
-   "acc_nav": "1.178195",
+   "nav": "1.019329",
+   "acc_nav": "1.019329",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
+   "code": "00QQ3MM",
+   "name": "中银理财全球配置固收美元3个月最短持有期",
+   "risk": "R2中低风险",
+   "min_amount": 100000.0,
+   "nav": "1.179812",
+   "acc_nav": "1.179812",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "美元"
@@ -13390,45 +13346,23 @@
    "currency": "美元"
   },
   {
-   "code": "00QQ3MM",
+   "code": "00QQ3MK",
    "name": "中银理财全球配置固收美元3个月最短持有期",
    "risk": "R2中低风险",
-   "min_amount": 100000.0,
-   "nav": "1.179812",
-   "acc_nav": "1.179812",
+   "min_amount": 1.0,
+   "nav": "1.178195",
+   "acc_nav": "1.178195",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "美元"
   },
   {
-   "code": "CYQWFZQDXCL180DA",
-   "name": "中银理财-稳富固收增强打新策略180天持有期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.019329",
-   "acc_nav": "1.019329",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
-   "code": "CYQZFZSGZ180D05A",
-   "name": "中银理财-智富指数跟踪策略180天持有期05",
-   "risk": "R3中风险",
-   "min_amount": 1000.0,
-   "nav": "1.006104",
-   "acc_nav": "1.006104",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
-   "code": "LXTTZYUSD01I",
+   "code": "LXTTZYUSD01K",
    "name": "中银理财-美元乐享天天（进阶增益型）",
    "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.193370",
-   "acc_nav": "1.193370",
+   "min_amount": 100000.0,
+   "nav": "1.194662",
+   "acc_nav": "1.194662",
    "nav_date": "2026-12-16",
    "form": "现金管理",
    "currency": "美元"
@@ -13445,12 +13379,12 @@
    "currency": "美元"
   },
   {
-   "code": "LXTTZYUSD01K",
+   "code": "LXTTZYUSD01I",
    "name": "中银理财-美元乐享天天（进阶增益型）",
    "risk": "R2中低风险",
-   "min_amount": 100000.0,
-   "nav": "1.194662",
-   "acc_nav": "1.194662",
+   "min_amount": 1.0,
+   "nav": "1.193370",
+   "acc_nav": "1.193370",
    "nav_date": "2026-12-16",
    "form": "现金管理",
    "currency": "美元"
@@ -13467,6 +13401,17 @@
    "currency": "美元"
   },
   {
+   "code": "CYQZFZSGZ180D05A",
+   "name": "中银理财-智富指数跟踪策略180天持有期05",
+   "risk": "R3中风险",
+   "min_amount": 1000.0,
+   "nav": "1.006104",
+   "acc_nav": "1.006104",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
    "code": "WFZQSZRKB",
    "name": "中银理财-稳富固收增强双债策略日开",
    "risk": "R2中低风险",
@@ -13478,23 +13423,23 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQWFZQQQPZ90D4A",
-   "name": "中银理财-稳富固收增强全球配置90天持有期4号",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.015523",
-   "acc_nav": "1.015523",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
    "code": "CYQWFZQQQDY60DA",
    "name": "中银理财-稳富固收增强全球多元策略60天持有期",
    "risk": "R2中低风险",
    "min_amount": 1.0,
    "nav": "1.015785",
    "acc_nav": "1.015785",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
+   "code": "CYQWFZQQQPZ90D4A",
+   "name": "中银理财-稳富固收增强全球配置90天持有期4号",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.015523",
+   "acc_nav": "1.015523",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
@@ -13511,18 +13456,18 @@
    "currency": "人民币"
   },
   {
-   "code": "HXTT11I",
-   "name": "中银理财-惠享天天11号",
-   "risk": "R1低风险",
-   "min_amount": 1.0,
-   "nav": "",
-   "acc_nav": "",
+   "code": "QQPZ1YM",
+   "name": "中银理财全球配置固收美元1年最短持有期",
+   "risk": "R2中低风险",
+   "min_amount": 100000.0,
+   "nav": "1.188382",
+   "acc_nav": "1.188382",
    "nav_date": "2026-12-16",
-   "form": "现金管理",
-   "currency": "人民币"
+   "form": "最短持有期",
+   "currency": "美元"
   },
   {
-   "code": "HXTT11K",
+   "code": "HXTT11I",
    "name": "中银理财-惠享天天11号",
    "risk": "R1低风险",
    "min_amount": 1.0,
@@ -13544,15 +13489,15 @@
    "currency": "人民币"
   },
   {
-   "code": "QQPZ1YM",
-   "name": "中银理财全球配置固收美元1年最短持有期",
-   "risk": "R2中低风险",
-   "min_amount": 100000.0,
-   "nav": "1.188382",
-   "acc_nav": "1.188382",
+   "code": "HXTT11K",
+   "name": "中银理财-惠享天天11号",
+   "risk": "R1低风险",
+   "min_amount": 1.0,
+   "nav": "",
+   "acc_nav": "",
    "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "美元"
+   "form": "现金管理",
+   "currency": "人民币"
   },
   {
    "code": "QQPZ1YL",
@@ -13973,15 +13918,15 @@
    "currency": "人民币"
   },
   {
-   "code": "QQGPJAUDRKC",
-   "name": "中银理财全球配置高评级澳元日日开",
-   "risk": "R1低风险",
-   "min_amount": 1.0,
-   "nav": "1.036723",
-   "acc_nav": "1.036723",
+   "code": "CYQESG18MB",
+   "name": "中银理财-ESG优享固收增强18个月持有期",
+   "risk": "R2中低风险",
+   "min_amount": 200000.0,
+   "nav": "1.057870",
+   "acc_nav": "1.057870",
    "nav_date": "2026-12-16",
-   "form": "现金管理",
-   "currency": "澳元"
+   "form": "最短持有期",
+   "currency": "人民币"
   },
   {
    "code": "0YIXTT112A",
@@ -13995,15 +13940,15 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQESG18MB",
-   "name": "中银理财-ESG优享固收增强18个月持有期",
-   "risk": "R2中低风险",
-   "min_amount": 200000.0,
-   "nav": "1.057870",
-   "acc_nav": "1.057870",
+   "code": "QQGPJAUDRKC",
+   "name": "中银理财全球配置高评级澳元日日开",
+   "risk": "R1低风险",
+   "min_amount": 1.0,
+   "nav": "1.036723",
+   "acc_nav": "1.036723",
    "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
+   "form": "现金管理",
+   "currency": "澳元"
   },
   {
    "code": "QQGPJGBPRKC",
@@ -14017,17 +13962,6 @@
    "currency": "英镑"
   },
   {
-   "code": "QQGPJHKDRKC",
-   "name": "中银理财全球配置高评级港币日日开",
-   "risk": "R1低风险",
-   "min_amount": 1.0,
-   "nav": "1.023441",
-   "acc_nav": "1.023441",
-   "nav_date": "2026-12-16",
-   "form": "现金管理",
-   "currency": "港币"
-  },
-  {
    "code": "QQPZGPJGBP3MG",
    "name": "中银理财全球配置高评级英镑3个月最短持有期",
    "risk": "R1低风险",
@@ -14037,6 +13971,17 @@
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "英镑"
+  },
+  {
+   "code": "QQGPJHKDRKC",
+   "name": "中银理财全球配置高评级港币日日开",
+   "risk": "R1低风险",
+   "min_amount": 1.0,
+   "nav": "1.023441",
+   "acc_nav": "1.023441",
+   "nav_date": "2026-12-16",
+   "form": "现金管理",
+   "currency": "港币"
   },
   {
    "code": "QQPZGPJHKD3MC",
@@ -14083,17 +14028,6 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQWFXYJX90D04A",
-   "name": "中银理财-稳富信用精选90天持有期4号",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.022262",
-   "acc_nav": "1.022262",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
    "code": "CYQWFZQQQDY368DA",
    "name": "中银理财-稳富固收增强全球多元策略368天持有期",
    "risk": "R2中低风险",
@@ -14105,23 +14039,23 @@
    "currency": "人民币"
   },
   {
-   "code": "WF2025204",
-   "name": "中银理财-稳富磐石封闭式2025年204期",
+   "code": "CYQWFXYJX90D04A",
+   "name": "中银理财-稳富信用精选90天持有期4号",
    "risk": "R2中低风险",
    "min_amount": 1.0,
-   "nav": "1.033596",
-   "acc_nav": "1.033596",
-   "nav_date": "2026-12-10",
-   "form": "封闭",
+   "nav": "1.022262",
+   "acc_nav": "1.022262",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
    "currency": "人民币"
   },
   {
-   "code": "CYQZFQQDY180DA",
-   "name": "中银理财-智富全球多元策略180天持有期",
-   "risk": "R3中风险",
-   "min_amount": 1000.0,
-   "nav": "1.004508",
-   "acc_nav": "1.004508",
+   "code": "CYQWFZQHYLD14DA",
+   "name": "中银理财-稳富固收增强行业轮动策略14天持有期",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.034744",
+   "acc_nav": "1.034744",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
@@ -14138,14 +14072,25 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQWFZQHYLD14DA",
-   "name": "中银理财-稳富固收增强行业轮动策略14天持有期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.034744",
-   "acc_nav": "1.034744",
+   "code": "CYQZFQQDY180DA",
+   "name": "中银理财-智富全球多元策略180天持有期",
+   "risk": "R3中风险",
+   "min_amount": 1000.0,
+   "nav": "1.004508",
+   "acc_nav": "1.004508",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
+   "code": "WF2025204",
+   "name": "中银理财-稳富磐石封闭式2025年204期",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.033596",
+   "acc_nav": "1.033596",
+   "nav_date": "2026-12-10",
+   "form": "封闭",
    "currency": "人民币"
   },
   {
@@ -14267,17 +14212,6 @@
    "acc_nav": "1.081741",
    "nav_date": "2026-12-16",
    "form": "现金管理",
-   "currency": "人民币"
-  },
-  {
-   "code": "WFZQ2025071",
-   "name": "（对公专属）中银理财-稳富固收增强优加封闭式2025年71期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.021812",
-   "acc_nav": "1.021812",
-   "nav_date": "2026-12-17",
-   "form": "封闭",
    "currency": "人民币"
   },
   {
@@ -14468,14 +14402,14 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQWFZQHYLD30DA",
-   "name": "中银理财-稳富固收增强行业轮动策略30天持有期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.037886",
-   "acc_nav": "1.037886",
+   "code": "HXTT04E",
+   "name": "中银理财-惠享天天4号",
+   "risk": "R1低风险",
+   "min_amount": 0.01,
+   "nav": "",
+   "acc_nav": "",
    "nav_date": "2026-12-16",
-   "form": "最短持有期",
+   "form": "现金管理",
    "currency": "人民币"
   },
   {
@@ -14490,14 +14424,14 @@
    "currency": "人民币"
   },
   {
-   "code": "HXTT04E",
-   "name": "中银理财-惠享天天4号",
-   "risk": "R1低风险",
-   "min_amount": 0.01,
-   "nav": "",
-   "acc_nav": "",
+   "code": "CYQWFZQHYLD30DA",
+   "name": "中银理财-稳富固收增强行业轮动策略30天持有期",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.037886",
+   "acc_nav": "1.037886",
    "nav_date": "2026-12-16",
-   "form": "现金管理",
+   "form": "最短持有期",
    "currency": "人民币"
   },
   {
@@ -14509,6 +14443,17 @@
    "acc_nav": "1.036641",
    "nav_date": "2026-12-10",
    "form": "封闭",
+   "currency": "人民币"
+  },
+  {
+   "code": "0YIXTT055B",
+   "name": "中银理财-怡享天天55号",
+   "risk": "R1低风险",
+   "min_amount": 0.01,
+   "nav": "",
+   "acc_nav": "",
+   "nav_date": "2026-12-16",
+   "form": "现金管理",
    "currency": "人民币"
   },
   {
@@ -14534,19 +14479,8 @@
    "currency": "人民币"
   },
   {
-   "code": "0YIXTT055B",
-   "name": "中银理财-怡享天天55号",
-   "risk": "R1低风险",
-   "min_amount": 0.01,
-   "nav": "",
-   "acc_nav": "",
-   "nav_date": "2026-12-16",
-   "form": "现金管理",
-   "currency": "人民币"
-  },
-  {
-   "code": "0YIXTT019B",
-   "name": "中银理财-怡享天天19号",
+   "code": "0YIXTT109A",
+   "name": "中银理财-怡享天天109号",
    "risk": "R1低风险",
    "min_amount": 0.01,
    "nav": "",
@@ -14578,8 +14512,8 @@
    "currency": "人民币"
   },
   {
-   "code": "0YIXTT023B",
-   "name": "中银理财-怡享天天23号",
+   "code": "0YIXTT019B",
+   "name": "中银理财-怡享天天19号",
    "risk": "R1低风险",
    "min_amount": 0.01,
    "nav": "",
@@ -14600,8 +14534,8 @@
    "currency": "人民币"
   },
   {
-   "code": "0YIXTT109A",
-   "name": "中银理财-怡享天天109号",
+   "code": "0YIXTT036B",
+   "name": "中银理财-怡享天天36号",
    "risk": "R1低风险",
    "min_amount": 0.01,
    "nav": "",
@@ -14622,25 +14556,14 @@
    "currency": "人民币"
   },
   {
-   "code": "0YIXTT036B",
-   "name": "中银理财-怡享天天36号",
+   "code": "0YIXTT023B",
+   "name": "中银理财-怡享天天23号",
    "risk": "R1低风险",
    "min_amount": 0.01,
    "nav": "",
    "acc_nav": "",
    "nav_date": "2026-12-16",
    "form": "现金管理",
-   "currency": "人民币"
-  },
-  {
-   "code": "CYQWFZDJQ7DC",
-   "name": "中银理财-稳富中短久期7天持有期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.042842",
-   "acc_nav": "1.042842",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
    "currency": "人民币"
   },
   {
@@ -14655,25 +14578,36 @@
    "currency": "人民币"
   },
   {
-   "code": "HXTT07M",
-   "name": "中银理财-惠享天天7号",
-   "risk": "R1低风险",
+   "code": "CYQWFZDJQ7DC",
+   "name": "中银理财-稳富中短久期7天持有期",
+   "risk": "R2中低风险",
    "min_amount": 1.0,
-   "nav": "",
-   "acc_nav": "",
+   "nav": "1.042842",
+   "acc_nav": "1.042842",
    "nav_date": "2026-12-16",
-   "form": "现金管理",
+   "form": "最短持有期",
    "currency": "人民币"
   },
   {
-   "code": "HXTT07K",
-   "name": "中银理财-惠享天天7号",
-   "risk": "R1低风险",
+   "code": "WFXYJXDZRKD",
+   "name": "中银理财-稳富信用精选短债日开理财产品",
+   "risk": "R2中低风险",
    "min_amount": 1.0,
-   "nav": "",
-   "acc_nav": "",
+   "nav": "1.048776",
+   "acc_nav": "1.048776",
    "nav_date": "2026-12-16",
-   "form": "现金管理",
+   "form": "每日开放",
+   "currency": "人民币"
+  },
+  {
+   "code": "CYQWF90D12B",
+   "name": "中银理财-稳富90天持有期12",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.047760",
+   "acc_nav": "1.047760",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
    "currency": "人民币"
   },
   {
@@ -14688,14 +14622,25 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQWF90D12B",
-   "name": "中银理财-稳富90天持有期12",
-   "risk": "R2中低风险",
+   "code": "HXTT07K",
+   "name": "中银理财-惠享天天7号",
+   "risk": "R1低风险",
    "min_amount": 1.0,
-   "nav": "1.047760",
-   "acc_nav": "1.047760",
+   "nav": "",
+   "acc_nav": "",
    "nav_date": "2026-12-16",
-   "form": "最短持有期",
+   "form": "现金管理",
+   "currency": "人民币"
+  },
+  {
+   "code": "HXTT07M",
+   "name": "中银理财-惠享天天7号",
+   "risk": "R1低风险",
+   "min_amount": 1.0,
+   "nav": "",
+   "acc_nav": "",
+   "nav_date": "2026-12-16",
+   "form": "现金管理",
    "currency": "人民币"
   },
   {
@@ -14996,17 +14941,6 @@
    "currency": "人民币"
   },
   {
-   "code": "0YIXTT107A",
-   "name": "中银理财-怡享天天107号",
-   "risk": "R1低风险",
-   "min_amount": 0.01,
-   "nav": "",
-   "acc_nav": "",
-   "nav_date": "2026-12-16",
-   "form": "现金管理",
-   "currency": "人民币"
-  },
-  {
    "code": "CYQWFQQ90DB",
    "name": "中银理财-稳富全球配置90天持有期",
    "risk": "R2中低风险",
@@ -15015,6 +14949,17 @@
    "acc_nav": "1.040431",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
+   "code": "0YIXTT107A",
+   "name": "中银理财-怡享天天107号",
+   "risk": "R1低风险",
+   "min_amount": 0.01,
+   "nav": "",
+   "acc_nav": "",
+   "nav_date": "2026-12-16",
+   "form": "现金管理",
    "currency": "人民币"
   },
   {
@@ -15062,28 +15007,6 @@
    "currency": "人民币"
   },
   {
-   "code": "HXTT06K",
-   "name": "中银理财-惠享天天6号",
-   "risk": "R1低风险",
-   "min_amount": 0.01,
-   "nav": "",
-   "acc_nav": "",
-   "nav_date": "2026-12-16",
-   "form": "现金管理",
-   "currency": "人民币"
-  },
-  {
-   "code": "HXTT06M",
-   "name": "中银理财-惠享天天6号",
-   "risk": "R1低风险",
-   "min_amount": 1.0,
-   "nav": "",
-   "acc_nav": "",
-   "nav_date": "2026-12-16",
-   "form": "现金管理",
-   "currency": "人民币"
-  },
-  {
    "code": "QQGPJUSDRKZ",
    "name": "中银理财全球配置高评级美元日日开",
    "risk": "R1低风险",
@@ -15106,19 +15029,19 @@
    "currency": "美元"
   },
   {
-   "code": "CYQWFZQZSGZ90D01A",
-   "name": "中银理财-稳富固收增强指数跟踪策略90天持有期",
-   "risk": "R2中低风险",
+   "code": "HXTT06M",
+   "name": "中银理财-惠享天天6号",
+   "risk": "R1低风险",
    "min_amount": 1.0,
-   "nav": "1.018629",
-   "acc_nav": "1.018629",
+   "nav": "",
+   "acc_nav": "",
    "nav_date": "2026-12-16",
-   "form": "最短持有期",
+   "form": "现金管理",
    "currency": "人民币"
   },
   {
-   "code": "0YIXTT106A",
-   "name": "中银理财-怡享天天106号",
+   "code": "HXTT06K",
+   "name": "中银理财-惠享天天6号",
    "risk": "R1低风险",
    "min_amount": 0.01,
    "nav": "",
@@ -15128,12 +15051,23 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQWFZQHYLD180DA",
-   "name": "中银理财-稳富固收增强行业轮动策略180天持有期",
+   "code": "CYQZFZSLD180DA",
+   "name": "中银理财-智富指数轮动策略180天持有期",
+   "risk": "R3中风险",
+   "min_amount": 1000.0,
+   "nav": "1.001537",
+   "acc_nav": "1.001537",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
+   "code": "CYQWFZQZSGZ90D01A",
+   "name": "中银理财-稳富固收增强指数跟踪策略90天持有期",
    "risk": "R2中低风险",
    "min_amount": 1.0,
-   "nav": "1.032809",
-   "acc_nav": "1.032809",
+   "nav": "1.018629",
+   "acc_nav": "1.018629",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
@@ -15150,25 +15084,25 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQZFZSLD180DA",
-   "name": "中银理财-智富指数轮动策略180天持有期",
-   "risk": "R3中风险",
-   "min_amount": 1000.0,
-   "nav": "1.001537",
-   "acc_nav": "1.001537",
+   "code": "CYQWFZQHYLD180DA",
+   "name": "中银理财-稳富固收增强行业轮动策略180天持有期",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.032809",
+   "acc_nav": "1.032809",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
   },
   {
-   "code": "WF2025200",
-   "name": "中银理财-稳富磐石封闭式2025年200期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.034221",
-   "acc_nav": "1.034221",
-   "nav_date": "2026-12-10",
-   "form": "封闭",
+   "code": "0YIXTT106A",
+   "name": "中银理财-怡享天天106号",
+   "risk": "R1低风险",
+   "min_amount": 0.01,
+   "nav": "",
+   "acc_nav": "",
+   "nav_date": "2026-12-16",
+   "form": "现金管理",
    "currency": "人民币"
   },
   {
@@ -15180,6 +15114,17 @@
    "acc_nav": "1.019654",
    "nav_date": "2026-12-16",
    "form": "其他",
+   "currency": "人民币"
+  },
+  {
+   "code": "WF2025200",
+   "name": "中银理财-稳富磐石封闭式2025年200期",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.034221",
+   "acc_nav": "1.034221",
+   "nav_date": "2026-12-10",
+   "form": "封闭",
    "currency": "人民币"
   },
   {
@@ -15205,14 +15150,14 @@
    "currency": "人民币"
   },
   {
-   "code": "YXTT06K",
-   "name": "中银理财-悦享天添6号",
+   "code": "CYQWF7D10B",
+   "name": "中银理财-稳富7天持有期10",
    "risk": "R2中低风险",
    "min_amount": 1.0,
-   "nav": "1.041336",
-   "acc_nav": "1.041336",
+   "nav": "1.051897",
+   "acc_nav": "1.051897",
    "nav_date": "2026-12-16",
-   "form": "其他",
+   "form": "最短持有期",
    "currency": "人民币"
   },
   {
@@ -15227,14 +15172,14 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQWF7D10B",
-   "name": "中银理财-稳富7天持有期10",
+   "code": "YXTT06K",
+   "name": "中银理财-悦享天添6号",
    "risk": "R2中低风险",
    "min_amount": 1.0,
-   "nav": "1.051897",
-   "acc_nav": "1.051897",
+   "nav": "1.041336",
+   "acc_nav": "1.041336",
    "nav_date": "2026-12-16",
-   "form": "最短持有期",
+   "form": "其他",
    "currency": "人民币"
   },
   {
@@ -15469,17 +15414,6 @@
    "currency": "人民币"
   },
   {
-   "code": "FCYQZQ5Y1B",
-   "name": "中银理财“福”（5年）最短持有期固收增强理财产品",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.075132",
-   "acc_nav": "1.075132",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
    "code": "WF2025198",
    "name": "中银理财-稳富磐石封闭式2025年198期",
    "risk": "R2中低风险",
@@ -15488,6 +15422,17 @@
    "acc_nav": "1.043517",
    "nav_date": "2026-12-10",
    "form": "封闭",
+   "currency": "人民币"
+  },
+  {
+   "code": "FCYQZQ5Y1B",
+   "name": "中银理财“福”（5年）最短持有期固收增强理财产品",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.075132",
+   "acc_nav": "1.075132",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
    "currency": "人民币"
   },
   {
@@ -15744,23 +15689,23 @@
    "currency": "人民币"
   },
   {
-   "code": "CYQWFYX7DG",
-   "name": "中银理财-稳富优享7天持有期",
-   "risk": "R2中低风险",
-   "min_amount": 1.0,
-   "nav": "1.043532",
-   "acc_nav": "1.043532",
-   "nav_date": "2026-12-16",
-   "form": "最短持有期",
-   "currency": "人民币"
-  },
-  {
    "code": "CYQWFZQ180D5E",
    "name": "中银理财-稳富增强（180天持有期）05",
    "risk": "R2中低风险",
    "min_amount": 1.0,
    "nav": "1.036372",
    "acc_nav": "1.036372",
+   "nav_date": "2026-12-16",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
+   "code": "CYQWFYX7DG",
+   "name": "中银理财-稳富优享7天持有期",
+   "risk": "R2中低风险",
+   "min_amount": 1.0,
+   "nav": "1.043532",
+   "acc_nav": "1.043532",
    "nav_date": "2026-12-16",
    "form": "最短持有期",
    "currency": "人民币"
