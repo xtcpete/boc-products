@@ -1,7 +1,29 @@
 {
- "updated_at": "2026-12-31 22:05（北京时间）",
- "total": 3017,
+ "updated_at": "2027-01-01 13:35（北京时间）",
+ "total": 3019,
  "products": [
+  {
+   "code": "WFG7D2A",
+   "name": "中银理财-稳富高评级7天持有期2号",
+   "risk": "R1低风险",
+   "min_amount": 1.0,
+   "nav": "",
+   "acc_nav": "",
+   "nav_date": "",
+   "form": "最短持有期",
+   "currency": "人民币"
+  },
+  {
+   "code": "WFTTZY3A",
+   "name": "中银理财-稳富高评级日开3号",
+   "risk": "R1低风险",
+   "min_amount": 1.0,
+   "nav": "",
+   "acc_nav": "",
+   "nav_date": "",
+   "form": "每日开放",
+   "currency": "人民币"
+  },
   {
    "code": "CYQWFXYJX368D03A",
    "name": "中银理财-稳富信用精选368天持有期3号",
